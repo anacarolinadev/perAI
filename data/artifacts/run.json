@@ -1,0 +1,71 @@
+{
+  "id": "run-20261213-213811",
+  "modelo": "mlp-20261213-2138",
+  "git_commit": "sem-commit",
+  "seed": 42,
+  "hiperparametros": {
+    "dim": 2048,
+    "ocultas": [
+      64,
+      32
+    ],
+    "epochs": 80,
+    "lr": 0.003,
+    "l2": 0.001
+  },
+  "dataset": {
+    "arquivo": "dataset_cid11_burnout.csv",
+    "sha256": "fdfc2aa4560e5a75b6a7deb1362993c3977c8092bb5d7daa1eda430531f91257"
+  },
+  "artefato": {
+    "arquivo": "modelo_burnout.npz",
+    "sha256": "22a76af9941fe29da1a564b8d8e169f5d0265876b19aa684ee8ab6c87c98ded8",
+    "versao": "mlp-20261213-2138"
+  },
+  "metricas_teste": {
+    "acuracia": 1.0,
+    "f1_macro": 1.0,
+    "por_classe": {
+      "sim": {
+        "precisao": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "suporte": 172
+      },
+      "nao": {
+        "precisao": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "suporte": 221
+      },
+      "ambiguo": {
+        "precisao": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "suporte": 131
+      }
+    },
+    "matriz_confusao": [
+      [
+        172,
+        0,
+        0
+      ],
+      [
+        0,
+        221,
+        0
+      ],
+      [
+        0,
+        0,
+        131
+      ]
+    ],
+    "rotulos": [
+      "sim",
+      "nao",
+      "ambiguo"
+    ]
+  }
+}

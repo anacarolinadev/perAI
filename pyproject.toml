@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "perai"
+version = "0.3.0"
+description = "Apoio a triagem de burnout (CID-11) com agentes, testes psicologicos e relatorio parcial"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "Uso academico" }
+authors = [{ name = "Equipe perAI" }]
+dependencies = [
+  "numpy>=2.0",
+  "fastapi>=0.110",
+  "uvicorn>=0.29",
+  "pydantic>=2.6",
+]
+
+[project.optional-dependencies]
+docs = ["pypdf>=5.0"]
+
+[project.scripts]
+perai = "perai.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+perai = ["py.typed"]

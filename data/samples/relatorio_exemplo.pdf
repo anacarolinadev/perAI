@@ -1,0 +1,141 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [6 0 R 8 0 R 10 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Length 3410 >>
+stream
+BT /F2 16.0 Tf 1 0 0 1 54.0 782.0 Tm (Relatorio final - perAI) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 749.4 Tm (Caso: caso-96777fa4db | Gerado em: 13/12/2026 21:07 | Versao do modelo: mlp-20261213-2138) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 64.0 723.9 Tm (Ferramenta de apoio a decisao: os resultados gerados por IA nao substituem sua analise criteriosa,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 64.0 711.2 Tm (julgamento clinico e responsabilidade etica na avaliacao do caso. Nao coleta CPF, CNPJ, cartao,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 64.0 698.5 Tm (telefone, e-mail, @ ou URL: a identificacao e feita apenas por codigos de paciente e de psicologo.) Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 666.8 Tm (1. Dados do atendimento) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 640.0 Tm (- Codigo do paciente: PAC-0001) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 625.5 Tm (- Codigo do Psicologo\(a\): PSI-0001) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 611.0 Tm (- Relatos recebidos: 1) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 596.5 Tm (- Consentimento registrado: sim) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 582.0 Tm (- Dados pessoais: nao coletados \(sem nome, CPF, CNPJ, cartao, telefone, e-mail, @ ou URL\)) Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 549.5 Tm (2. Sintese da triagem) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 522.6 Tm (- Suspeita de burnout: sim) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 508.1 Tm (- Confianca agregada: 79%) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 493.6 Tm (- Vinculo com trabalho descrito: sim) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 479.1 Tm (- Decisao do fluxo: prosseguir_testes) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 464.6 Tm (- Proximo passo: Seguir para a etapa de testes psicologicos \(BAT e/ou CBI-Br\) e gerar relatorio) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 451.1 Tm (parcial cruzando relatos e escores.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 426.6 Tm (Probabilidades agregadas: sim 79%,) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 411.1 Tm (nao 13%,) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 395.6 Tm (ambiguo 8%.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 371.1 Tm (Os relatos analisados apresentam sinais compativeis com a suspeita de burnout em contexto) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 357.6 Tm (ocupacional \(exaustao e/ou distanciamento mental\), motivo pelo qual foi sugerida a aplicacao dos) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 344.1 Tm (instrumentos indicados. Os escores devem ser lidos como apoio descritivo, nunca como confirmacao) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 330.6 Tm (diagnostica.) Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 298.1 Tm (3. Achados por relato) Tj ET
+BT /F2 11.0 Tf 1 0 0 1 54.0 264.2 Tm (relato-1) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 239.4 Tm (- Classificacao do modelo: sim \(79%\)) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 224.9 Tm (- Vinculo ocupacional: sim) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 210.4 Tm (- Sinais lexicais: exaustao: exausto; distanciamento: cinico, perdi o entusiasmo; trabalho:) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 196.9 Tm (trabalho, chefe, metas) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 182.4 Tm (- Tokens de maior peso \(explicacao\): impossiveis, chefe, metas, que, o) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 167.9 Tm (- Trecho analisado: "Faz meses que chego ao trabalho exausto e cinico. Meu chefe cobra metas) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 154.4 Tm (impossiveis e perdi o entusiasmo pelo que faco.") Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 112.9 Tm (4. Hipoteses alternativas consideradas) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 86.0 Tm (- Nenhuma condicao alternativa destacada.) Tj ET
+
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 5 0 R >>
+endobj
+7 0 obj
+<< /Length 3854 >>
+stream
+BT /F2 12.5 Tf 1 0 0 1 54.0 788.0 Tm (5. Testes psicologicos aplicados) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 761.1 Tm (Instrumento | Escala | Itens | Media | Faixa descritiva) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 748.5 Tm (Burnout Assessment Tool \(BAT - versao brasileira para o trabalho\) | Exaustao | 8 | 4.0 | muito elevado) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 735.9 Tm (Burnout Assessment Tool \(BAT - versao brasileira para o trabalho\) | Distanciamento mental | 5 | 4.0 | muito) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 724.3 Tm (elevado) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 711.7 Tm (Burnout Assessment Tool \(BAT - versao brasileira para o trabalho\) | Declinio no controle cognitivo | 5 | 4.0 |) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 700.1 Tm (muito elevado) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 687.5 Tm (Burnout Assessment Tool \(BAT - versao brasileira para o trabalho\) | Declinio no controle emocional | 5 | 4.0 |) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 675.9 Tm (muito elevado) Tj ET
+BT /F1 8.6 Tf 1 0 0 1 54.0 663.2 Tm (Burnout Assessment Tool | Total \(23 itens\) | 23 | 4.0 | muito elevado) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 64.0 639.6 Tm (Cautela: BAT nao possui pontos de corte clinicos validados; faixas sao descritivas \(Schaufeli et al.,) Tj ET
+BT /F1 9.4 Tf 1 0 0 1 64.0 626.9 Tm (2020\).) Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 595.3 Tm (6. Cruzamento relatos x testes) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 567.4 Tm (Exaustao - convergente.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 552.9 Tm (- Relatos: relato-1: exausto.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 538.4 Tm (- Testes: Burnout Assessment Tool / Exaustao = 4.0 \(muito elevado\).) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 513.9 Tm (Distanciamento mental - convergente.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 499.4 Tm (- Relatos: relato-1: cinico, perdi o entusiasmo.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 484.9 Tm (- Testes: Burnout Assessment Tool / Distanciamento mental = 4.0 \(muito elevado\).) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 460.4 Tm (Declinio cognitivo - escore elevado sem correspondencia no relato.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 445.9 Tm (- Testes: Burnout Assessment Tool / Declinio no controle cognitivo = 4.0 \(muito elevado\).) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 421.4 Tm (Declinio emocional - escore elevado sem correspondencia no relato.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 406.9 Tm (- Testes: Burnout Assessment Tool / Declinio no controle emocional = 4.0 \(muito elevado\).) Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 365.4 Tm (7. Alertas) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 338.5 Tm (- Nenhum alerta adicional.) Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 306.0 Tm (8. Encaminhamentos sugeridos) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 279.1 Tm (- Discutir os escores com o paciente, articular intervencoes no trabalho \(redistribuicao de) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 265.6 Tm (carga, apoio da lideranca, pausas\) e reavaliar em 4-8 semanas.) Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 233.1 Tm (9. Limitacoes) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 206.3 Tm (- Ferramenta de apoio: nao fecha diagnostico e nao substitui entrevista clinica.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 191.8 Tm (- BAT e CBI-Br nao possuem pontos de corte clinicos validados na versao brasileira; as faixas) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 178.3 Tm (sao descritivas.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 163.8 Tm (- A base de conhecimento e academica e limitada \(relatos sinteticos\); pode conter vieses de) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 150.3 Tm (amostragem e de linguagem.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 135.8 Tm (- Dados sensiveis: uso condicionado a consentimento e a base legal da LGPD \(art. 11\).) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 121.3 Tm (- CRP nao e coletado: o registro profissional e de uso exclusivo do psicologo no documento) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 107.8 Tm (final validado por ele.) Tj ET
+BT /F2 12.5 Tf 1 0 0 1 54.0 75.3 Tm (10. Fontes) Tj ET
+
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 7 0 R >>
+endobj
+9 0 obj
+<< /Length 762 >>
+stream
+BT /F1 10.0 Tf 1 0 0 1 62.0 788.0 Tm (- OMS - CID-11 \(QD85, 2022/2024\)) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 773.5 Tm (- dataset_cid11_burnout.csv) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 759.0 Tm (- dataset_confusao_diagnostica.csv) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 744.5 Tm (- dataset_risco_suicidio.csv) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 730.0 Tm (- CFP. Inteligencia Artificial na Psicologia: guia para uma pratica etica e responsavel \(2025\).) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 62.0 715.5 Tm (- CFP. Orientacoes sobre testes psicologicos online; Resolucao sobre TICs.) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 682.0 Tm (_Relatorio gerado automaticamente pelo perAI v1. Revisao obrigatoria por psicologo\(a\)) Tj ET
+BT /F1 10.0 Tf 1 0 0 1 54.0 668.5 Tm (responsavel._) Tj ET
+
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 9 0 R >>
+endobj
+xref
+0 11
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000134 00000 n 
+0000000231 00000 n 
+0000000333 00000 n 
+0000003795 00000 n 
+0000003931 00000 n 
+0000007837 00000 n 
+0000007973 00000 n 
+0000008786 00000 n 
+trailer
+<< /Size 11 /Root 1 0 R >>
+startxref
+8923
+%%EOF

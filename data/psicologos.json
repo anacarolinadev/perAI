@@ -1,0 +1,22 @@
+{
+  "psicologos": {
+    "WERWER67": {
+      "salt": "91ff11aa3ade65ae48c206e19d26e962",
+      "hash": "98391f754db51a4b4a154cbc2c8228a332b9cd3368394616289148c5f43c76bd",
+      "iteracoes": 260000,
+      "criado_em": "2026-12-14T03:00:36+00:00"
+    },
+    "Psi0021": {
+      "salt": "310c8bf1ae6b09eac060f086366aa0cf",
+      "hash": "ea2fa48b75c916be2d47a95c60374747022b06845967d6020ed69d7f8d4cb408",
+      "iteracoes": 260000,
+      "criado_em": "2026-12-14T19:12:48+00:00"
+    },
+    "asdfg": {
+      "salt": "7f7d7be13f8953d13a7db539b411a6ce",
+      "hash": "690321c7afcbe70bb2a712bd6c486810f022dad68a93a5354e6f9c1a30277bf1",
+      "iteracoes": 260000,
+      "criado_em": "2026-12-15T12:49:44+00:00"
+    }
+  }
+}

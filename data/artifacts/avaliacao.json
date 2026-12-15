@@ -1,0 +1,152 @@
+{
+  "gerado_em": "2026-12-13T21:41:31+00:00",
+  "modelo": "mlp-20261213-2138",
+  "metricas_teste": {
+    "acuracia": 1.0,
+    "f1_macro": 1.0,
+    "por_classe": {
+      "sim": {
+        "precisao": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "suporte": 172
+      },
+      "nao": {
+        "precisao": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "suporte": 221
+      },
+      "ambiguo": {
+        "precisao": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "suporte": 131
+      }
+    },
+    "matriz_confusao": [
+      [
+        172,
+        0,
+        0
+      ],
+      [
+        0,
+        221,
+        0
+      ],
+      [
+        0,
+        0,
+        131
+      ]
+    ],
+    "rotulos": [
+      "sim",
+      "nao",
+      "ambiguo"
+    ]
+  },
+  "vazamento": {
+    "n_teste": 524,
+    "com_ngrama_comum_8": 432,
+    "proporcao": 0.824,
+    "observacao": "Sobreposicao alta indica templates repetidos entre treino e teste."
+  },
+  "vies": {
+    "por_comprimento": {
+      "q1 (n=113)": {
+        "acuracia": 1.0,
+        "comprimento_medio": 8.2
+      },
+      "q2 (n=133)": {
+        "acuracia": 1.0,
+        "comprimento_medio": 10.4
+      },
+      "q3 (n=126)": {
+        "acuracia": 1.0,
+        "comprimento_medio": 12.5
+      },
+      "q4 (n=152)": {
+        "acuracia": 1.0,
+        "comprimento_medio": 17.4
+      }
+    },
+    "por_contexto": {
+      "com_termos_de_trabalho": {
+        "n": 165,
+        "acuracia": 1.0
+      },
+      "sem_termos_de_trabalho": {
+        "n": 359,
+        "acuracia": 1.0
+      }
+    },
+    "distribuicao_classes": {
+      "sim": 172,
+      "nao": 221,
+      "ambiguo": 131
+    },
+    "sem_demograficos": "Os datasets nao trazem genero, raca/etnia, idade ou regiao; nao e possivel auditar vies demografico. Auditoria futura deve coletar metadados minimos."
+  },
+  "distribuicao_treino": {
+    "sim": 806,
+    "nao": 1033,
+    "ambiguo": 613
+  },
+  "generalizacao_externa": {
+    "treino": "dataset_cid11_burnout.csv (somente)",
+    "avaliacao": "dataset_confusao_diagnostica.csv (rotulos harmonizados)",
+    "metricas": {
+      "acuracia": 0.416,
+      "f1_macro": 0.3599,
+      "por_classe": {
+        "sim": {
+          "precisao": 1.0,
+          "recall": 0.1267,
+          "f1": 0.2249,
+          "suporte": 150
+        },
+        "nao": {
+          "precisao": 0.6574,
+          "recall": 0.5164,
+          "f1": 0.5784,
+          "suporte": 275
+        },
+        "ambiguo": {
+          "precisao": 0.1774,
+          "recall": 0.6267,
+          "f1": 0.2765,
+          "suporte": 75
+        }
+      },
+      "matriz_confusao": [
+        [
+          19,
+          46,
+          85
+        ],
+        [
+          0,
+          142,
+          133
+        ],
+        [
+          0,
+          28,
+          47
+        ]
+      ],
+      "rotulos": [
+        "sim",
+        "nao",
+        "ambiguo"
+      ]
+    },
+    "distribuicao_prevista": {
+      "sim": 19,
+      "nao": 216,
+      "ambiguo": 265
+    }
+  }
+}

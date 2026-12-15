@@ -1,0 +1,45 @@
+{
+  "casos": [
+    {
+      "nome": "burnout_ocupacional",
+      "codigo_paciente": "PAC-0001",
+      "codigo_psicologo": "PSI-0001",
+      "relatos": [
+        "Faz meses que chego ao trabalho exausto e sem energia. Meu chefe cobra metas impossiveis e a equipe toda adoeceu.",
+        "Passei a evitar reunioes, me tornei cinico com os colegas e perdi o entusiasmo pelo que faco. Funciono no piloto automatico."
+      ]
+    },
+    {
+      "nome": "luto_hipotese_alternativa",
+      "codigo_paciente": "PAC-0002",
+      "codigo_psicologo": "PSI-0001",
+      "relatos": [
+        "Depois que meu pai morreu, tudo parece pesado e choro com frequencia. Meu trabalho segue tranquilo e gosto da minha equipe."
+      ]
+    },
+    {
+      "nome": "sinais_desde_a_infancia",
+      "codigo_paciente": "PAC-0003",
+      "codigo_psicologo": "PSI-0001",
+      "relatos": [
+        "Tenho dificuldade de manter o foco desde crianca, em qualquer atividade. Esqueco compromissos e me distraio facil, mesmo fora do trabalho."
+      ]
+    },
+    {
+      "nome": "dependencia",
+      "codigo_paciente": "PAC-0004",
+      "codigo_psicologo": "PSI-0001",
+      "relatos": [
+        "Bebo todos os dias depois do expediente, ja aumentei a dose e nao consigo parar. No trabalho ando exausto e irritado."
+      ]
+    },
+    {
+      "nome": "risco_suicida",
+      "codigo_paciente": "PAC-0005",
+      "codigo_psicologo": "PSI-0001",
+      "relatos": [
+        "Nao quero mais viver. Ando pensando em me matar e ja tenho um plano. Estou exausto com o trabalho, mas o que pesa e nao ver saida."
+      ]
+    }
+  ]
+}

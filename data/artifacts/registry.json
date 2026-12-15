@@ -1,0 +1,18 @@
+[
+  {
+    "versao": "mlp-20261213-2137",
+    "run": "run-20261213-213727",
+    "artefato_sha256_prefixo": "53239ea1a338",
+    "acuracia_teste": 1.0,
+    "f1_macro_teste": 1.0,
+    "promovido": false
+  },
+  {
+    "versao": "mlp-20261213-2138",
+    "run": "run-20261213-213811",
+    "artefato_sha256_prefixo": "22a76af9941f",
+    "acuracia_teste": 1.0,
+    "f1_macro_teste": 1.0,
+    "promovido": false
+  }
+]
