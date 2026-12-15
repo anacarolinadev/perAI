@@ -1,0 +1,18 @@
+INFO:     127.0.0.1:54038 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54042 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52582 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52586 - "GET /cadastrar HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52768 - "GET /cadastrar HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51439 - "POST /v1/auth/registrar HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51439 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51439 - "GET /v1/auth/eu HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51444 - "POST /v1/casos HTTP/1.1" 201 Created
+INFO:     127.0.0.1:62751 - "GET / HTTP/1.1" 303 See Other
+INFO:     127.0.0.1:62751 - "GET /entrar HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54515 - "GET /teste/Db8hvA6bl9U32NnK-AySxNuiVBRoKrH9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54515 - "GET /v1/publico/testes/Db8hvA6bl9U32NnK-AySxNuiVBRoKrH9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56712 - "POST /v1/publico/testes/Db8hvA6bl9U32NnK-AySxNuiVBRoKrH9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56713 - "GET /v1/casos/caso-6b6d5033f6 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56713 - "GET /v1/casos/caso-6b6d5033f6/relatorio?formato=md HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56713 - "GET /v1/casos/caso-6b6d5033f6/relatorio?formato=pdf HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52653 - "POST /v1/casos/caso-6b6d5033f6/relatorio/pdf/salvar HTTP/1.1" 200 OK

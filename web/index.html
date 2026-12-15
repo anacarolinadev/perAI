@@ -1,0 +1,563 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>perAI - apoio à identificação de burnout</title>
+<style>
+  :root{
+    --bg:#0f172a; --card:#111c34; --card2:#16233f; --linha:#243352;
+    --texto:#e7edf8; --suave:#9fb0cc; --acento:#6ea8fe; --ok:#4ade80;
+    --alerta:#fbbf24; --risco:#f87171;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:linear-gradient(180deg,#0b1220,#0f172a 40%);color:var(--texto);
+       font:15px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif}
+  header{padding:28px 20px 10px;max-width:980px;margin:0 auto}
+  h1{margin:0 0 6px;font-size:26px;letter-spacing:.2px}
+  header p{margin:0;color:var(--suave)}
+  .topo{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;flex-wrap:wrap}
+  .usuario{display:flex;align-items:center;gap:8px}
+  body.carregando{visibility:hidden}
+  .aviso{max-width:980px;margin:12px auto 0;padding:10px 14px;border:1px solid #4b3a12;
+         background:#241c08;color:#fde68a;border-radius:10px;font-size:13px}
+  main{max-width:980px;margin:0 auto;padding:18px 20px 80px}
+  .card{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:18px;margin:16px 0}
+  .card h2{margin:0 0 12px;font-size:17px;color:#cfe0ff}
+  label{display:block;font-size:13px;color:var(--suave);margin:10px 0 4px}
+  textarea{width:100%;min-height:92px;background:#0d1629;border:1px solid var(--linha);
+           color:var(--texto);border-radius:10px;padding:10px;resize:vertical;font:inherit}
+  input[type=text]{width:100%;background:#0d1629;border:1px solid var(--linha);color:var(--texto);
+                   border-radius:10px;padding:9px 10px;font:inherit}
+  button{cursor:pointer;border:0;border-radius:10px;padding:10px 16px;font-weight:600;
+         background:var(--acento);color:#06122a;margin-top:12px}
+  button:disabled{opacity:.55;cursor:not-allowed}
+  button.sec{background:#1d2b49;color:var(--texto);border:1px solid var(--linha)}
+  .linha{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+  .chip{display:inline-block;padding:3px 10px;border-radius:999px;font-size:12px;font-weight:600}
+  .chip.ok{background:#0c2e1c;color:var(--ok);border:1px solid #14532d}
+  .chip.warn{background:#2b2208;color:var(--alerta);border:1px solid #4b3a12}
+  .chip.bad{background:#2c1014;color:var(--risco);border:1px solid #5b1b21}
+  .chip.neutro{background:#182644;color:#bcd0f0;border:1px solid var(--linha)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:8px}
+  .mini{background:var(--card2);border:1px solid var(--linha);border-radius:10px;padding:10px 12px}
+  .mini b{display:block;font-size:12px;color:var(--suave);font-weight:600;margin-bottom:4px}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}
+  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--linha);vertical-align:top}
+  th{color:var(--suave);font-weight:600}
+  .relato{background:var(--card2);border:1px solid var(--linha);border-radius:10px;padding:12px;margin:10px 0}
+  .tokens span{display:inline-block;margin:2px 4px 2px 0;padding:1px 7px;border-radius:7px;
+               background:#1b2a4a;font-family:ui-monospace,Consolas,monospace;font-size:12px}
+  .tokens span.pos{background:#0f3320;color:#86efac}
+  .tokens span.neg{background:#331a1a;color:#fca5a5}
+  .item{padding:8px 0;border-bottom:1px dashed #1f2d49}
+  .item p{margin:0 0 6px}
+  .opcoes{display:flex;gap:6px;flex-wrap:wrap}
+  .opcoes label{display:inline-flex;align-items:center;gap:5px;margin:0;padding:5px 9px;
+                border:1px solid var(--linha);border-radius:8px;background:#0d1629;
+                color:var(--texto);font-size:12px;cursor:pointer}
+  .opcoes input{accent-color:var(--acento)}
+  .botao-sec{display:inline-block;border-radius:10px;padding:10px 16px;font-weight:600;
+             background:#1d2b49;color:var(--texto);border:1px solid var(--linha);
+             text-decoration:none;font-size:14px}
+  .botao-arquivo{display:inline-block;cursor:pointer;border-radius:10px;padding:9px 14px;
+                 font-weight:600;background:#1d2b49;color:var(--texto);border:1px solid var(--linha)}
+  pre{white-space:pre-wrap;background:#0b1324;border:1px solid var(--linha);border-radius:10px;
+      padding:14px;font:13px/1.5 ui-monospace,Consolas,monospace;color:#d7e3f7;max-height:560px;overflow:auto}
+  .download{border:1px solid #2a4a7a;background:linear-gradient(180deg,#12233d,#0f1b30);
+            border-radius:12px;padding:14px;margin-bottom:14px}
+  .download b{display:block;font-size:14px;color:#dbe8ff;margin-bottom:2px}
+  .download .nome{display:block;color:var(--suave);font-size:12px;margin-top:2px}
+  .download button{margin-top:0}
+  .ok-msg{min-height:18px;margin-top:10px;color:#86efac;font-size:13px}
+  .muted{color:var(--suave);font-size:13px}
+  .erro{color:#fca5a5;font-size:14px}
+  ul{margin:6px 0 0 18px;padding:0}
+</style>
+</head>
+<body class="carregando">
+<header>
+  <div class="topo">
+    <div>
+      <h1>perAI</h1>
+      <p>Apoio a identificação de burnout a partir de 1-3 relatos, com testes e relatório final.</p>
+    </div>
+    <div class="usuario">
+      <span class="chip neutro" id="usuario">verificando sessao...</span>
+      <button class="sec" id="sair" type="button">Sair</button>
+    </div>
+  </div>
+</header>
+<div class="aviso">Ferramenta de apoio à decisão: os resultados gerados por IA não substituem sua análise criteriosa, julgamento clínico e responsabilidade ética na avaliação do caso.</div>
+
+<main>
+  <section class="card">
+    <h2>1. Relatos do caso</h2>
+    <div class="grid">
+      <div>
+        <label for="codPaciente">Codigo do paciente</label>
+        <input id="codPaciente" type="text" maxlength="32" placeholder="ex.: PAC-0001" autocomplete="off" />
+      </div>
+    </div>
+    <p class="muted">O codigo do Psicologo(a) vem da sua sessao. No relato, nao informe nome, CPF,
+      CNPJ, CRP, cartao, telefone, e-mail, @ ou URL: o sistema recusa esses dados e nao grava nada
+      em disco.</p>
+    <div class="linha" style="margin-top:12px">
+      <label class="botao-arquivo" for="pdfs">Anexar relatos em PDF (opcional)</label>
+      <input id="pdfs" type="file" accept="application/pdf" multiple hidden />
+      <span class="muted" id="pdfInfo">Nenhum PDF selecionado</span>
+    </div>
+    <p class="muted">O PDF e lido em memoria apenas para extrair o texto e descartado em seguida;
+      nenhum arquivo fica armazenado.</p>
+    <div id="relatos"></div>
+    <div class="linha">
+      <button class="sec" id="add" type="button">+ Adicionar relato</button>
+    </div>
+    <label><input type="checkbox" id="consent" /> Declaro que ha consentimento informado e base legal (LGPD art. 11) para tratar estes dados.</label>
+    <button id="analisar" type="button">Analisar relatos</button>
+    <div id="erro" class="erro"></div>
+  </section>
+
+  <section id="triagem" class="card" hidden>
+    <h2>2. Triagem</h2>
+    <div id="triagemConteudo"></div>
+  </section>
+
+  <section id="testes" class="card" hidden>
+    <h2>3. Testes indicados ao paciente</h2>
+    <div id="testesConteudo"></div>
+  </section>
+
+  <section id="relatorio" class="card" hidden>
+    <h2>4. Relatorio</h2>
+    <div class="download">
+      <b>Relatorio pronto</b>
+      <span class="nome" id="nomeArquivo"></span>
+      <div class="linha" style="margin-top:10px">
+        <button id="salvarServidor" type="button">Salvar em pasta do computador</button>
+        <button class="sec" id="salvarComo" type="button">Salvar como... (navegador)</button>
+        <button class="sec" id="baixarPdf" type="button">Baixar PDF</button>
+        <button class="sec" id="baixarMd" type="button">Baixar .md</button>
+        <button class="sec" id="baixarJson" type="button">Baixar dados (.json)</button>
+        <button class="sec" id="copiar" type="button">Copiar texto</button>
+      </div>
+      <div class="ok-msg" id="statusDownload" role="status"></div>
+    </div>
+    <pre id="relatorioConteudo"></pre>
+  </section>
+</main>
+
+<script>
+const API = "";
+let casoAtual = null;
+let arquivosPdf = [];
+let pdfCache = null;
+
+const $ = (id) => document.getElementById(id);
+
+function adicionarRelato(valor = "") {
+  const total = document.querySelectorAll("#relatos textarea").length;
+  if (total >= 3) return alert("O sistema aceita no maximo 3 relatos.");
+  const wrapper = document.createElement("div");
+  wrapper.innerHTML = `<label>Relato ${total + 1}</label>
+    <textarea placeholder="Descreva o relato clinico, sem dados identificaveis."></textarea>`;
+  wrapper.querySelector("textarea").value = valor;
+  $("relatos").appendChild(wrapper);
+}
+
+function lerArquivoBase64(arquivo) {
+  return new Promise((resolver, rejeitar) => {
+    const leitor = new FileReader();
+    leitor.onload = () => resolver(String(leitor.result).split(",")[1] || "");
+    leitor.onerror = () => rejeitar(new Error(`Falha ao ler ${arquivo.name}.`));
+    leitor.readAsDataURL(arquivo);
+  });
+}
+
+$("pdfs").addEventListener("change", async (evento) => {
+  $("erro").textContent = "";
+  const selecionados = [...evento.target.files].slice(0, 3);
+  arquivosPdf = [];
+  for (const arquivo of selecionados) {
+    if (arquivo.type && arquivo.type !== "application/pdf") {
+      $("erro").textContent = `${arquivo.name} nao e um PDF.`;
+      continue;
+    }
+    if (arquivo.size > 5 * 1024 * 1024) {
+      $("erro").textContent = `${arquivo.name} excede 5 MB.`;
+      continue;
+    }
+    arquivosPdf.push({ nome: arquivo.name, conteudo_base64: await lerArquivoBase64(arquivo) });
+  }
+  $("pdfInfo").textContent = arquivosPdf.length
+    ? `${arquivosPdf.length} PDF(s): ${arquivosPdf.map((a) => a.nome).join(", ")}`
+    : "Nenhum PDF selecionado";
+});
+
+async function post(url, corpo) {
+  const resposta = await fetch(API + url, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(corpo),
+  });
+  if (resposta.status === 401) {
+    window.location.replace("/entrar");
+  }
+  const dados = await resposta.json().catch(() => ({}));
+  if (!resposta.ok) throw new Error(dados.detail || `Erro ${resposta.status}`);
+  return dados;
+}
+
+function chips(triagem) {
+  const decisao = triagem.decisao;
+  const mapa = {
+    prosseguir_testes: ["ok", "Prosseguir com testes"],
+    investigar_outras_condicoes: ["warn", "Investigar outras condicoes"],
+    risco_agudo: ["bad", "Risco agudo - protocolo"],
+  };
+  const [classe, texto] = mapa[decisao] || ["neutro", decisao];
+  const risco = triagem.risco?.nivel || "nenhum";
+  const riscoClasse = risco === "alto" ? "bad" : risco === "moderado" ? "warn" : "ok";
+  return `
+    <div class="linha">
+      <span class="chip ${classe}">${texto}</span>
+      <span class="chip neutro">Burnout: ${triagem.suspeita_burnout ? "suspeita" : "sem suspeita"}</span>
+      <span class="chip ${riscoClasse}">Risco suicida: ${risco}</span>
+      <span class="chip ${triagem.dependencia?.flag ? "warn" : "neutro"}">Dependencia: ${triagem.dependencia?.flag ? "sinalizada" : "nao"}</span>
+    </div>`;
+}
+
+function renderTriagem(dados) {
+  const t = dados.triagem;
+  const relatos = (t.por_relato || []).map((r) => {
+    const tokens = (r.explicacao || []).slice(0, 6).map((e) =>
+      `<span class="${e.delta >= 0 ? "pos" : "neg"}">${e.token} ${e.delta >= 0 ? "+" : ""}${e.delta}</span>`).join("");
+    const sinais = Object.entries(r.sinais || {}).filter(([, v]) => v.length)
+      .map(([k, v]) => `<li><b>${k}</b>: ${v.join(", ")}</li>`).join("");
+    return `<div class="relato">
+      <div class="linha"><b>${r.relato}</b>
+        <span class="chip neutro">${r.rotulo}</span>
+        <span class="muted">score ${(r.score?.total ?? 0).toFixed(2)} = modelo ${r.score?.modelo ?? "-"} + base ${r.score?.knn ?? "-"} + regras ${r.score?.regras ?? "-"}</span>
+      </div>
+      <p class="muted" style="margin:6px 0">Vinculo ocupacional: ${r.vinculo_trabalho ? "sim" : "nao"}</p>
+      <ul>${sinais || "<li class='muted'>sem sinais lexicais</li>"}</ul>
+      <div class="tokens">${tokens || "<span>sem tokens destacados</span>"}</div>
+    </div>`;
+  }).join("");
+
+  const difs = (t.diferenciais_considerados || []).map((d) =>
+    `<tr><td><b>${d.condicao}</b></td><td>${d.n}</td><td>${d.exemplos?.[0]?.justificativa || "-"}</td></tr>`).join("");
+
+  const alertas = (t.alertas || []).map((a) => `<li>${a}</li>`).join("");
+  const encaminhamento = t.encaminhamento_psiquiatrico ? `<p><b>Encaminhamento psiquiatrico:</b> ${t.encaminhamento_psiquiatrico}</p>` : "";
+
+  $("triagemConteudo").innerHTML = `
+    ${chips(t)}
+    <p class="muted">Código do paciente <code>${dados.codigo_paciente}</code> - Código do Psicólogo(a) <code>${dados.codigo_psicologo}</code></p>
+    <div class="grid">
+      <div class="mini"><b>Confianca</b>${(t.confianca * 100).toFixed(0)}%</div>
+      <div class="mini"><b>Score composto</b>${t.score_composto}</div>
+      <div class="mini"><b>Vinculo com trabalho</b>${t.vinculo_trabalho ? "sim" : "nao"}</div>
+      <div class="mini"><b>Relatos</b>${(t.por_relato || []).length}</div>
+    </div>
+    <p style="margin-top:12px"><b>Proximo passo:</b> ${t.proximo_passo}</p>
+    ${encaminhamento}
+    ${alertas ? `<p><b>Alertas</b></p><ul>${alertas}</ul>` : ""}
+    <h3 style="margin:16px 0 4px;font-size:15px">Relatos analisados</h3>
+    ${relatos}
+    ${difs ? `<h3 style="margin:16px 0 4px;font-size:15px">Hipoteses alternativas</h3>
+      <table><tr><th>Condicao</th><th>Casos semelhantes</th><th>Justificativa</th></tr>${difs}</table>` : ""}
+    <p class="muted" style="margin-top:12px">Caso <code>${dados.id}</code> - modelo ${dados.modelo_versao}</p>
+  `;
+  $("triagem").hidden = false;
+}
+
+function renderConvite(dados) {
+  const t = dados.triagem;
+  const sugeridos = t.instrumentos_sugeridos || [];
+  if (t.decisao !== "prosseguir_testes" || !sugeridos.length) {
+    $("testes").hidden = true;
+    return;
+  }
+  const convite = dados.convite || {};
+  const link = convite.link ? `${location.origin}${convite.link}` : "";
+  const respondido = Boolean(dados.respostas_paciente_em);
+  const itens = sugeridos.map((s) =>
+    `<li><b>${s.id.toUpperCase()}</b> - ${s.versao}<br><span class="muted">${s.justificativa}</span></li>`).join("");
+  $("testesConteudo").innerHTML = `
+    <p class="muted">A analise dos relatos indicou testes. Eles devem ser respondidos pelo paciente;
+      o cruzamento com os relatos so acontece depois das respostas.</p>
+    <ul>${itens}</ul>
+    <div class="download">
+      <b>${respondido ? "Respostas recebidas" : "Link para o paciente responder"}</b>
+      <span class="nome">${respondido
+        ? "Gere o relatorio final abaixo."
+        : "Envie este link ao paciente. Validade: " + (convite.expira_em || "-") + "."}</span>
+      <div class="linha" style="margin-top:10px">
+        <input id="linkTeste" type="text" readonly value="${link}" style="flex:1;min-width:240px" />
+        <button class="sec" id="copiarLink" type="button">Copiar link</button>
+        <a class="botao-sec" href="${link}" target="_blank" rel="noopener">Abrir formulario</a>
+      </div>
+      <div class="linha" style="margin-top:10px">
+        <button class="sec" id="atualizarCaso" type="button">Verificar respostas</button>
+        <button id="gerarFinal" type="button" ${respondido ? "" : "disabled"}>Gerar relatorio final</button>
+      </div>
+      <div class="erro" id="erroConvite"></div>
+    </div>`;
+  $("testes").hidden = false;
+  $("copiarLink").onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(link);
+      $("copiarLink").textContent = "Copiado!";
+      setTimeout(() => { $("copiarLink").textContent = "Copiar link"; }, 1600);
+    } catch {
+      $("erroConvite").textContent = "Copie o link manualmente.";
+    }
+  };
+  $("atualizarCaso").onclick = verificarRespostas;
+  $("gerarFinal").onclick = gerarRelatorio;
+}
+
+async function verificarRespostas() {
+  try {
+    const resposta = await fetch(`${API}/v1/casos/${casoAtual}`);
+    if (resposta.status === 401) { window.location.replace("/entrar"); return; }
+    const dados = await resposta.json();
+    if (!(dados.respostas_paciente_em || (dados.testes || []).length)) {
+      $("erroConvite").textContent = "Ainda nao ha respostas do paciente.";
+      return;
+    }
+    $("erroConvite").textContent = "";
+    renderConvite(dados);
+    await gerarRelatorio();
+  } catch (erro) {
+    $("erroConvite").textContent = erro.message;
+  }
+}
+
+async function gerarRelatorio() {
+  const resposta = await fetch(`${API}/v1/casos/${casoAtual}/relatorio?formato=md`);
+  if (resposta.status === 401) {
+    window.location.replace("/entrar");
+    return;
+  }
+  const texto = await resposta.text();
+  if (!resposta.ok) {
+    $("relatorio").hidden = false;
+    $("relatorioConteudo").textContent = texto;
+    return;
+  }
+  $("relatorioConteudo").textContent = texto;
+  $("relatorio").hidden = false;
+  $("nomeArquivo").textContent = `Caso ${casoAtual} - ${new Date().toLocaleString("pt-BR")}`;
+  $("salvarComo").onclick = salvarComo;
+  $("salvarServidor").onclick = salvarNoComputador;
+  $("baixarPdf").onclick = () => baixarDaApi("pdf");
+  $("baixarMd").onclick = () => baixarDaApi("md");
+  $("baixarJson").onclick = () => baixarDaApi("json");
+  $("copiar").onclick = async () => {
+    try {
+      await navigator.clipboard.writeText(texto);
+      $("copiar").textContent = "Copiado!";
+      setTimeout(() => { $("copiar").textContent = "Copiar texto"; }, 1800);
+    } catch {
+      $("copiar").textContent = "Copie manualmente";
+    }
+  };
+  prepararPdf();
+  $("relatorio").scrollIntoView({ behavior: "smooth" });
+}
+
+function baixarDaApi(formato) {
+  const link = document.createElement("a");
+  link.href = `${API}/v1/casos/${casoAtual}/relatorio?formato=${formato}&download=true`;
+  link.download = `perai-relatorio-${casoAtual}.${formato}`;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  const status = $("statusDownload");
+  if (formato === "pdf") {
+    status.textContent = "Relatorio em PDF gerado. Download iniciado: por padrao o navegador salva na pasta Downloads.";
+  } else {
+    status.textContent = `Arquivo .${formato} gerado. Download iniciado: verifique a pasta Downloads do navegador.`;
+  }
+}
+
+function nomeArquivoPdf() {
+  const data = new Date().toISOString().slice(0, 10).replace(/-/g, "");
+  return `perai-relatorio-${casoAtual}-${data}.pdf`;
+}
+
+async function prepararPdf() {
+  pdfCache = null;
+  try {
+    const resposta = await fetch(`${API}/v1/casos/${casoAtual}/relatorio?formato=pdf`);
+    if (resposta.ok) pdfCache = await resposta.blob();
+  } catch {
+    pdfCache = null;
+  }
+}
+
+async function obterPdf() {
+  if (pdfCache) return pdfCache;
+  const resposta = await fetch(`${API}/v1/casos/${casoAtual}/relatorio?formato=pdf`);
+  if (resposta.status === 401) {
+    window.location.replace("/entrar");
+    throw new Error("Sessao expirada.");
+  }
+  if (!resposta.ok) throw new Error("Nao foi possivel gerar o PDF.");
+  pdfCache = await resposta.blob();
+  return pdfCache;
+}
+
+async function salvarComo() {
+  const status = $("statusDownload");
+  status.textContent = "";
+  const nome = nomeArquivoPdf();
+
+  let blob;
+  try {
+    blob = await obterPdf();
+  } catch (erro) {
+    status.textContent = `Erro ao gerar o PDF: ${erro.message}`;
+    return;
+  }
+
+  const temSeletor = window.isSecureContext && typeof window.showSaveFilePicker === "function";
+  if (!temSeletor) {
+    baixarBlob(blob, nome);
+    status.textContent =
+      "Seu navegador ou ambiente nao permite escolher a pasta; o PDF foi baixado para a pasta Downloads.";
+    return;
+  }
+
+  let destino;
+  try {
+    destino = await window.showSaveFilePicker({
+      suggestedName: nome,
+      startIn: "documents",
+      types: [{ description: "Documento PDF", accept: { "application/pdf": [".pdf"] } }],
+    });
+  } catch (erro) {
+    if (erro.name === "AbortError") {
+      status.textContent = "Salvamento cancelado.";
+      return;
+    }
+    baixarBlob(blob, nome);
+    status.textContent =
+      "Nao foi possivel abrir o seletor de pastas; o PDF foi baixado para a pasta Downloads.";
+    return;
+  }
+
+  try {
+    const arquivo = await destino.createWritable();
+    await arquivo.write(blob);
+    await arquivo.close();
+    status.textContent = `Relatorio salvo como "${destino.name}".`;
+  } catch (erro) {
+    if (erro.name === "AbortError") {
+      status.textContent = "Salvamento cancelado.";
+      return;
+    }
+    baixarBlob(blob, nome);
+    status.textContent =
+      "O navegador nao permitiu gravar nesse local (pasta protegida ou politica). O PDF foi baixado para a pasta Downloads; tente escolher Documentos ou Area de Trabalho.";
+  }
+}
+
+async function salvarNoComputador() {
+  const status = $("statusDownload");
+  const pasta = window.prompt(
+    "Pasta onde salvar o PDF (ex.: Downloads, Documentos, Desktop ou data/relatorios):",
+    "Downloads",
+  );
+  if (pasta === null) return;
+  status.textContent = "Salvando...";
+  try {
+    const resposta = await fetch(`${API}/v1/casos/${casoAtual}/relatorio/pdf/salvar`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ pasta }),
+    });
+    if (resposta.status === 401) {
+      window.location.replace("/entrar");
+      return;
+    }
+    const dados = await resposta.json().catch(() => ({}));
+    if (!resposta.ok) throw new Error(dados.detail || "Nao foi possivel salvar o PDF.");
+    status.textContent = `PDF salvo em: ${dados.caminho}`;
+  } catch (erro) {
+    status.textContent = `Erro ao salvar: ${erro.message}`;
+  }
+}
+
+function baixarBlob(blob, nome) {
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = nome;
+  document.body.appendChild(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(link.href), 2000);
+}
+
+$("add").onclick = () => adicionarRelato();
+$("analisar").onclick = async () => {
+  $("erro").textContent = "";
+  const textos = [...document.querySelectorAll("#relatos textarea")].map((t) => t.value.trim()).filter(Boolean);
+  const totalRelatos = textos.length + arquivosPdf.length;
+  if (!totalRelatos) {
+    $("erro").textContent = "Escreva um relato ou anexe um PDF.";
+    return;
+  }
+  if (totalRelatos > 3) {
+    $("erro").textContent = "Envie no maximo 3 relatos (escritos + PDFs).";
+    return;
+  }
+  if (!$("consent").checked) { $("erro").textContent = "O consentimento e obrigatorio."; return; }
+  const codigoPaciente = $("codPaciente").value.trim();
+  if (!codigoPaciente) {
+    $("erro").textContent = "Informe o codigo do paciente.";
+    return;
+  }
+  try {
+    const dados = await post("/v1/casos", {
+      relatos: textos,
+      arquivos_pdf: arquivosPdf,
+      consentimento: true,
+      codigo_paciente: codigoPaciente,
+    });
+    casoAtual = dados.id;
+    renderTriagem(dados);
+    $("relatorio").hidden = true;
+    if (dados.triagem.decisao === "prosseguir_testes") {
+      renderConvite(dados);
+    } else {
+      $("testes").hidden = true;
+      await gerarRelatorio();
+    }
+  } catch (erro) {
+    $("erro").textContent = erro.message;
+  }
+};
+
+$("sair").onclick = async () => {
+  try { await fetch("/v1/auth/logout", { method: "POST" }); } catch { /* ignora */ }
+  window.location.replace("/entrar");
+};
+
+(async function iniciar() {
+  try {
+    const resposta = await fetch("/v1/auth/eu");
+    if (!resposta.ok) { window.location.replace("/entrar"); return; }
+    const dados = await resposta.json();
+    $("usuario").textContent = `Código do Psicólogo(a) ${dados.codigo}`;
+    document.body.classList.remove("carregando");
+    adicionarRelato();
+  } catch {
+    window.location.replace("/entrar");
+  }
+})();
+</script>
+</body>
+</html>

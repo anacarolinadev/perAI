@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>perAI - questionario</title>
+<style>
+  :root{--bg:#0b1220;--card:#111c34;--card2:#16233f;--linha:#243352;--texto:#e7edf8;
+        --suave:#9fb0cc;--acento:#6ea8fe;--erro:#fca5a5}
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 600px at 50% -10%,#16233f,#0b1220 60%);
+       color:var(--texto);font:15px/1.55 "Segoe UI",system-ui,-apple-system,sans-serif;padding:24px}
+  .wrap{max-width:760px;margin:0 auto}
+  h1{margin:0 0 4px;font-size:24px;letter-spacing:.2px}
+  .sub{margin:0 0 18px;color:var(--suave);font-size:14px}
+  .card{background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:22px;margin-bottom:16px}
+  h2{font-size:16px;margin:0 0 6px;color:#cfe0ff}
+  h3{font-size:13px;margin:18px 0 4px;color:#cfe0ff}
+  .item{padding:10px 0;border-bottom:1px dashed #1f2d49}
+  .item p{margin:0 0 8px}
+  .opcoes{display:flex;gap:6px;flex-wrap:wrap}
+  .opcoes label{display:inline-flex;align-items:center;gap:5px;padding:6px 10px;border:1px solid var(--linha);
+                border-radius:8px;background:#0d1629;font-size:12.5px;cursor:pointer}
+  .opcoes input{accent-color:var(--acento)}
+  button{width:100%;margin-top:18px;border:0;border-radius:10px;padding:12px 16px;font-weight:700;
+         font-size:15px;background:var(--acento);color:#06122a;cursor:pointer}
+  button:disabled{opacity:.6;cursor:not-allowed}
+  .erro{min-height:20px;margin-top:12px;color:var(--erro);font-size:13px}
+  .ok{color:#86efac;font-size:15px}
+  .muted{color:var(--suave);font-size:13px}
+  small{display:block;margin-top:14px;color:#7f8fab;font-size:11.5px;line-height:1.5}
+  .aviso{color:#fde68a;background:#241c08;border:1px solid #4b3a12;border-radius:10px;
+         padding:10px 14px;font-size:13px;margin-bottom:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>perAI - questionario</h1>
+  <p class="sub" id="sub">Carregando...</p>
+  <div class="aviso">Responda com base em como voce tem se sentido. Nao ha resposta certa ou errada.
+    Suas respostas sao enviadas apenas ao profissional que solicitou a avaliacao.</div>
+  <div id="conteudo"></div>
+  <div class="erro" id="erro" role="alert"></div>
+  <small>Este link e pessoal e expira automaticamente. Nao e possivel responder duas vezes.</small>
+</div>
+
+<script>
+const TOKEN = window.location.pathname.split("/").filter(Boolean).pop();
+const $ = (id) => document.getElementById(id);
+let instrumentos = [];
+
+function opcoes(escala, nome) {
+  return Object.entries(escala)
+    .map(([valor, texto]) => `<label><input type="radio" name="${nome}" value="${valor}" />${texto}</label>`)
+    .join("");
+}
+
+function render(dados) {
+  $("sub").textContent = dados.codigo_paciente
+    ? `Paciente ${dados.codigo_paciente} - link valido ate ${dados.expira_em || "a data informada"}.`
+    : "";
+  const partes = [];
+  for (const instru of dados.instrumentos) {
+    if (!instru.itens.length) continue;
+    const blocos = {};
+    for (const item of instru.itens) {
+      blocos[item.dimensao] = blocos[item.dimensao] || [];
+      blocos[item.dimensao].push(item);
+    }
+    let html = `<div class="card"><h2>${instru.nome}</h2><p class="muted">${instru.versao}</p>`;
+    for (const [dim, itens] of Object.entries(blocos)) {
+      html += `<h3>${(instru.subescalas?.[dim]?.rotulo) || dim}</h3>`;
+      for (const item of itens) {
+        html += `<div class="item"><p>${item.numero}. ${item.texto}</p>
+          <div class="opcoes">${opcoes(instru.escala, `${instru.id}-${item.numero}`)}</div></div>`;
+      }
+    }
+    if ((instru.secundarias || []).length) {
+      html += `<h3>Sintomas secundarios</h3>`;
+      for (const item of instru.secundarias) {
+        html += `<div class="item"><p>${item.numero}. ${item.texto}</p>
+          <div class="opcoes">${opcoes(instru.escala, `${instru.id}-sec-${item.numero}`)}</div></div>`;
+      }
+    }
+    html += `</div>`;
+    partes.push(html);
+  }
+  partes.push(`<button id="enviar" type="button">Enviar respostas</button>`);
+  $("conteudo").innerHTML = partes.join("");
+  $("enviar").onclick = enviar;
+  instrumentos = dados.instrumentos;
+}
+
+function coletar() {
+  return instrumentos
+    .filter((instru) => instru.itens.length)
+    .map((instru) => {
+      const respostas = {};
+      const secundarias = {};
+      for (const item of instru.itens) {
+        const marcado = document.querySelector(`input[name="${instru.id}-${item.numero}"]:checked`);
+        if (marcado) respostas[item.numero] = Number(marcado.value);
+      }
+      for (const item of instru.secundarias || []) {
+        const marcado = document.querySelector(`input[name="${instru.id}-sec-${item.numero}"]:checked`);
+        if (marcado) secundarias[item.numero] = Number(marcado.value);
+      }
+      return { instrumento: instru.id, respostas, respostas_secundarias: secundarias };
+    });
+}
+
+async function enviar() {
+  $("erro").textContent = "";
+  const testes = coletar();
+  const faltando = testes.find((t) => {
+    const instru = instrumentos.find((i) => i.id === t.instrumento);
+    return instru.itens.some((item) => !(item.numero in t.respostas));
+  });
+  if (faltando) {
+    $("erro").textContent = "Responda todos os itens do questionario antes de enviar.";
+    return;
+  }
+  $("enviar").disabled = true;
+  $("enviar").textContent = "Enviando...";
+  try {
+    const resposta = await fetch(`/v1/publico/testes/${TOKEN}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ testes }),
+    });
+    const dados = await resposta.json().catch(() => ({}));
+    if (!resposta.ok) throw new Error(dados.detail || "Nao foi possivel enviar.");
+    $("conteudo").innerHTML = `<div class="card"><h2>Respostas enviadas</h2>
+      <p class="ok">Obrigado. Suas respostas foram registradas e serao analisadas pelo profissional responsavel.</p></div>`;
+    $("sub").textContent = "";
+  } catch (falha) {
+    $("erro").textContent = falha.message;
+    $("enviar").disabled = false;
+    $("enviar").textContent = "Enviar respostas";
+  }
+}
+
+async function carregar() {
+  try {
+    const resposta = await fetch(`/v1/publico/testes/${TOKEN}`);
+    const dados = await resposta.json().catch(() => ({}));
+    if (resposta.status === 404) throw new Error("Link invalido. Confira o endereco enviado pelo psicologo.");
+    if (resposta.status === 410) throw new Error("Este link expirou. Solicite um novo link ao psicologo.");
+    if (!resposta.ok) throw new Error(dados.detail || "Nao foi possivel abrir o questionario.");
+    if (dados.respondido) {
+      $("conteudo").innerHTML = `<div class="card"><h2>Questionario ja respondido</h2>
+        <p class="muted">${dados.mensagem || "Este link ja foi utilizado."}</p></div>`;
+      $("sub").textContent = "";
+      return;
+    }
+    render(dados);
+  } catch (falha) {
+    $("sub").textContent = "";
+    $("erro").textContent = falha.message;
+  }
+}
+
+carregar();
+</script>
+</body>
+</html>

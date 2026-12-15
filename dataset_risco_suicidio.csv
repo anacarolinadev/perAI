@@ -1,0 +1,501 @@
+﻿id,relato,nivel_risco,tipo_sinal,palavras_chave,encaminhamento_urgente
+1,Ultimamente às vezes me sinto sem esperança e tudo parece pesado depois que meu pai morreu.,baixo,sofrimento emocional,desesperança;solidão,não
+2,"Sinceramente, não quero mais viver e estou preparado(a) para fazer isso em casa.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+3,Acho que estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor nesse último semestre.,nenhum,sem sinal,,não
+4,Nas últimas semanas ando pensando que nada vai melhorar desde que mudei de cidade. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+5,"Faz alguns meses que estou estressado(a) com prazos, nada que um descanso não resolva nesse último semestre.",nenhum,sem sinal,,não
+6,"Não sei explicar, mas ando ansioso(a) com a prova, mas sigo me cuidando e estudando na faculdade. Já tentei conversar, mas ninguém entende.",nenhum,sem sinal,,não
+7,"Sinceramente, a vida perdeu o sentido e já pensei em desistir de tudo no meu dia a dia.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+8,"Nas últimas semanas sinto que sou um peso para os outros, mas passa rápido depois que meu pai morreu.",baixo,sofrimento emocional,desesperança;solidão,não
+9,"Nas últimas semanas ando ansioso(a) com a prova, mas sigo me cuidando e estudando depois que perdi o emprego.",nenhum,sem sinal,,não
+10,Faz alguns meses que penso que todo mundo ficaria melhor sem mim nesse último semestre. Mano.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+11,"Não sei explicar, mas já decidi que vou me matar e não vejo outra saída com a minha família. Não sei com quem falar.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+12,Faz alguns meses que me despedi das pessoas porque não pretendo estar aqui amanhã desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+13,"Acho que fiquei triste com uma notícia, mas já estou me recuperando desde que mudei de cidade. Não sei com quem falar.",nenhum,sem sinal,,não
+14,"Faz alguns meses que sinto que sou um peso para os outros, mas passa rápido com a minha família. Hoje resolvi escrever.",baixo,sofrimento emocional,desesperança;solidão,não
+15,Faz alguns meses que me despedi das pessoas porque não pretendo estar aqui amanhã na faculdade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+16,"Sinceramente, estou estressado(a) com prazos, nada que um descanso não resolva depois que perdi o emprego.",nenhum,sem sinal,,não
+17,Já faz um tempo que desejo dormir e não acordar mais na faculdade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+18,Nas últimas semanas ando pensando que nada vai melhorar nesse último semestre.,baixo,sofrimento emocional,desesperança;solidão,não
+19,"Não sei explicar, mas tenho me sentido muito sozinho(a) e sem vontade de ver ninguém no meu dia a dia. Trem.",baixo,sofrimento emocional,desesperança;solidão,não
+20,Nas últimas semanas desejo dormir e não acordar mais na faculdade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+21,"Já faz um tempo que me despedi das pessoas porque não pretendo estar aqui amanhã desde que mudei de cidade. Já tentei conversar, mas ninguém entende.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+22,Ultimamente a vida perdeu o sentido e já pensei em desistir de tudo desde que mudei de cidade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+23,Acho que desejo dormir e não acordar mais nesse último semestre.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+24,"Nas últimas semanas me despedi das pessoas porque não pretendo estar aqui amanhã com a minha família. Já tentei conversar, mas ninguém entende.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+25,"Acho que tive uma semana puxada, mas conversei com amigos e me animei depois que perdi o emprego.",nenhum,sem sinal,,não
+26,Acho que não quero mais viver e tô preparado(a) para fazer isso depois que meu pai morreu.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+27,Hoje de manhã percebi que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém no trabalho. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+28,Acho que ando pensando que nada vai melhorar desde que mudei de cidade. Não sei com quem falar.,baixo,sofrimento emocional,desesperança;solidão,não
+29,Ultimamente ando pensando que nada vai melhorar com a minha família.,baixo,sofrimento emocional,desesperança;solidão,não
+30,Ultimamente tenho me sentido muito sozinho(a) e sem vontade de ver ninguém com a minha família.,baixo,sofrimento emocional,desesperança;solidão,não
+31,Hoje de manhã percebi que às vezes me sinto sem esperança e tudo parece pesado depois que meu pai morreu.,baixo,sofrimento emocional,desesperança;solidão,não
+32,"Pra ser sincero(a), tenho me sentido muito sozinho(a) e sem vontade de ver ninguém depois que meu pai morreu. Trem.",baixo,sofrimento emocional,desesperança;solidão,não
+33,"Não sei explicar, mas às vezes me sinto sem esperança e tudo parece pesado depois que meu pai morreu. Minha família nem sabe.",baixo,sofrimento emocional,desesperança;solidão,não
+34,"Acho que fiquei triste com uma notícia, mas já tô me recuperando com a minha família. Tô guardando isso pra mim.",nenhum,sem sinal,,não
+35,"Sinceramente, tenho pensado que seria mais fácil não estar aqui depois que meu pai morreu.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+36,"Pra ser sincero(a), tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor nesse último semestre.",nenhum,sem sinal,,não
+37,Hoje de manhã percebi que estou pensando seriamente em tirar a minha vida desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+38,"Desde o ano passado fiquei triste com uma notícia, mas já estou me recuperando na faculdade.",nenhum,sem sinal,,não
+39,"Já faz um tempo que sinto que sou um peso para os outros, mas passa rápido depois que perdi o emprego.",baixo,sofrimento emocional,desesperança;solidão,não
+40,Nas últimas semanas às vezes me sinto sem esperança e tudo parece pesado no meu dia a dia.,baixo,sofrimento emocional,desesperança;solidão,não
+41,"Sinceramente, desejo dormir e não acordar mais depois da separação. Minha família nem sabe.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+42,"Não sei explicar, mas ando pensando que nada vai melhorar no meu dia a dia.",baixo,sofrimento emocional,desesperança;solidão,não
+43,"Ultimamente me sinto vazio(a) quase todo dia e sem motivação com a minha família. Já tentei conversar, mas ninguém entende.",baixo,sofrimento emocional,desesperança;solidão,não
+44,"Hoje de manhã percebi que sinto que sou um peso para os outros, mas passa rápido depois que perdi o emprego.",baixo,sofrimento emocional,desesperança;solidão,não
+45,Nas últimas semanas tenho um plano para acabar com a minha vida e não aguento mais depois que meu pai morreu.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+46,Já faz um tempo que ando pensando que nada vai melhorar depois da separação.,baixo,sofrimento emocional,desesperança;solidão,não
+47,Faz alguns meses que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém depois da separação. Hoje resolvi escrever.,baixo,sofrimento emocional,desesperança;solidão,não
+48,Nas últimas semanas às vezes queria sumir e nunca mais voltar depois que perdi o emprego. Hoje resolvi escrever.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+49,"Não sei explicar, mas às vezes me sinto sem esperança e tudo parece pesado com a minha família. Minha família nem sabe. Tipo assim.",baixo,sofrimento emocional,desesperança;solidão,não
+50,Desde o ano passado ando pensando que nada vai melhorar no trabalho.,baixo,sofrimento emocional,desesperança;solidão,não
+51,"Desde o ano passado fiquei triste com uma notícia, mas já estou me recuperando em casa.",nenhum,sem sinal,,não
+52,"Hoje de manhã percebi que estou estressado(a) com prazos, nada que um descanso não resolva na faculdade.",nenhum,sem sinal,,não
+53,Faz alguns meses que estou pensando seriamente em tirar a minha vida desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+54,Desde o ano passado às vezes queria sumir e nunca mais voltar depois que meu pai morreu.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+55,"Já faz um tempo que fiquei triste com uma notícia, mas já estou me recuperando depois que meu pai morreu.",nenhum,sem sinal,,não
+56,"Acho que sinto que sou um peso para os outros, mas passa rápido depois que perdi o emprego. Hoje resolvi escrever.",baixo,sofrimento emocional,desesperança;solidão,não
+57,Nas últimas semanas penso que todo mundo ficaria melhor sem mim em casa. Tô guardando isso pra mim.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+58,"Acho que sinto que sou um peso para os outros, mas passa rápido depois que meu pai morreu.",baixo,sofrimento emocional,desesperança;solidão,não
+59,"Não sei explicar, mas fiquei triste com uma notícia, mas já estou me recuperando em casa.",nenhum,sem sinal,,não
+60,"Sinceramente, às vezes queria sumir e nunca mais voltar desde que mudei de cidade. Tô guardando isso pra mim.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+61,Desde o ano passado às vezes me sinto sem esperança e tudo parece pesado no trabalho. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+62,"Não sei explicar, mas desejo dormir e não acordar mais em casa.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+63,"Não sei explicar, mas ando ansioso(a) com a prova, mas sigo me cuidando e estudando nesse último semestre. Oxente.",nenhum,sem sinal,,não
+64,"Pra ser sincero(a), me sinto vazio(a) quase todo dia e sem motivação no meu dia a dia. Tô guardando isso pra mim.",baixo,sofrimento emocional,desesperança;solidão,não
+65,"Sinceramente, ando ansioso(a) com a prova, mas sigo me cuidando e estudando no trabalho.",nenhum,sem sinal,,não
+66,"Ultimamente tive uma semana puxada, mas conversei com amigos e me animei depois que perdi o emprego.",nenhum,sem sinal,,não
+67,"Sinceramente, desejo dormir e não acordar mais depois que perdi o emprego.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+68,"Pra ser sincero(a), às vezes me sinto sem esperança e tudo parece pesado na faculdade.",baixo,sofrimento emocional,desesperança;solidão,não
+69,Acho que a vida perdeu o sentido e já pensei em desistir de tudo no trabalho.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+70,Acho que não quero mais viver e estou preparado(a) para fazer isso no trabalho.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+71,"Nas últimas semanas ando ansioso(a) com a prova, mas sigo me cuidando e estudando depois da separação.",nenhum,sem sinal,,não
+72,Ultimamente já decidi que vou me matar e não vejo outra saída no meu dia a dia.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+73,Hoje de manhã percebi que tenho pensado que seria mais fácil não estar aqui no trabalho.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+74,"Desde o ano passado penso que todo mundo ficaria melhor sem mim nesse último semestre. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+75,Faz alguns meses que me despedi das pessoas porque não pretendo estar aqui amanhã em casa.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+76,"Não sei explicar, mas não quero mais viver e estou preparado(a) para fazer isso no meu dia a dia.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+77,Hoje de manhã percebi que me sinto vazio(a) quase todo dia e sem motivação na faculdade.,baixo,sofrimento emocional,desesperança;solidão,não
+78,Desde o ano passado tenho pensado que seria mais fácil não estar aqui no meu dia a dia.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+79,Já faz um tempo que ando pensando que nada vai melhorar no trabalho. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+80,Hoje de manhã percebi que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém depois que perdi o emprego.,baixo,sofrimento emocional,desesperança;solidão,não
+81,"Já faz um tempo que fiquei triste com uma notícia, mas já estou me recuperando depois que perdi o emprego.",nenhum,sem sinal,,não
+82,"Nas últimas semanas ando ansioso(a) com a prova, mas sigo me cuidando e estudando desde que mudei de cidade. Já tentei conversar, mas ninguém entende.",nenhum,sem sinal,,não
+83,Acho que me despedi das pessoas porque não pretendo estar aqui amanhã na faculdade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+84,"Sinceramente, ando pensando que nada vai melhorar em casa.",baixo,sofrimento emocional,desesperança;solidão,não
+85,Hoje de manhã percebi que estou pensando seriamente em tirar a minha vida na faculdade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+86,Hoje de manhã percebi que tenho um plano para acabar com a minha vida e não aguento mais depois da separação. Uai.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+87,Já faz um tempo que desejo dormir e não acordar mais depois da separação.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+88,Já faz um tempo que estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor depois que meu pai morreu. Minha família nem sabe.,nenhum,sem sinal,,não
+89,Acho que estou pensando seriamente em tirar a minha vida em casa.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+90,"Ultimamente estou estressado(a) com prazos, nada que um descanso não resolva no trabalho. Minha família nem sabe.",nenhum,sem sinal,,não
+91,"Acho que ando ansioso(a) com a prova, mas sigo me cuidando e estudando na faculdade. Não sei com quem falar.",nenhum,sem sinal,,não
+92,"Nas últimas semanas sinto que sou um peso para os outros, mas passa rápido depois que meu pai morreu. Já tentei conversar, mas ninguém entende.",baixo,sofrimento emocional,desesperança;solidão,não
+93,Ultimamente desejo dormir e não acordar mais no meu dia a dia.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+94,"Pra ser sincero(a), me sinto vazio(a) quase todo dia e sem motivação no meu dia a dia.",baixo,sofrimento emocional,desesperança;solidão,não
+95,"Não sei explicar, mas tenho me sentido muito sozinho(a) e sem vontade de ver ninguém desde que mudei de cidade.",baixo,sofrimento emocional,desesperança;solidão,não
+96,"Pra ser sincero(a), ando ansioso(a) com a prova, mas sigo me cuidando e estudando no meu dia a dia.",nenhum,sem sinal,,não
+97,"Acho que estou estressado(a) com prazos, nada que um descanso não resolva no trabalho.",nenhum,sem sinal,,não
+98,Ultimamente não quero mais viver e estou preparado(a) para fazer isso depois que perdi o emprego.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+99,Nas últimas semanas não quero mais viver e estou preparado(a) para fazer isso depois da separação. Tô guardando isso pra mim.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+100,Desde o ano passado às vezes me sinto sem esperança e tudo parece pesado no trabalho.,baixo,sofrimento emocional,desesperança;solidão,não
+101,Desde o ano passado às vezes me sinto sem esperança e tudo parece pesado no meu dia a dia.,baixo,sofrimento emocional,desesperança;solidão,não
+102,Já faz um tempo que penso que todo mundo ficaria melhor sem mim nesse último semestre.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+103,Hoje de manhã percebi que ando pensando que nada vai melhorar depois da separação. Mano.,baixo,sofrimento emocional,desesperança;solidão,não
+104,"Acho que a vida perdeu o sentido e já pensei em desistir de tudo depois da separação. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+105,"Hoje de manhã percebi que estou estressado(a) com prazos, nada que um descanso não resolva no meu dia a dia.",nenhum,sem sinal,,não
+106,Faz alguns meses que às vezes queria sumir e nunca mais voltar depois que perdi o emprego. Hoje resolvi escrever.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+107,"Faz alguns meses que sinto que sou um peso para os outros, mas passa rápido no meu dia a dia. Tô.",baixo,sofrimento emocional,desesperança;solidão,não
+108,"Não sei explicar, mas me despedi das pessoas porque não pretendo estar aqui amanhã em casa. Hoje resolvi escrever.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+109,"Já faz um tempo que sinto que sou um peso para os outros, mas passa rápido depois que meu pai morreu.",baixo,sofrimento emocional,desesperança;solidão,não
+110,Faz alguns meses que desejo dormir e não acordar mais depois que meu pai morreu. Uai.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+111,"Nas últimas semanas fiquei triste com uma notícia, mas já estou me recuperando depois que perdi o emprego. Uai.",nenhum,sem sinal,,não
+112,Já faz um tempo que tenho um plano para acabar com a minha vida e não aguento mais no trabalho. Vei.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+113,"Faz alguns meses que tive uma semana puxada, mas conversei com amigos e me animei depois que meu pai morreu.",nenhum,sem sinal,,não
+114,"Desde o ano passado ando ansioso(a) com a prova, mas sigo me cuidando e estudando com a minha família. Hoje resolvi escrever.",nenhum,sem sinal,,não
+115,Nas últimas semanas penso que todo mundo ficaria melhor sem mim na faculdade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+116,Desde o ano passado já decidi que vou me matar e não vejo outra saída nesse último semestre. Tô guardando isso pra mim.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+117,Desde o ano passado tô pensando seriamente em tirar a minha vida depois da separação.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+118,"Desde o ano passado ando pensando que nada vai melhorar no trabalho. Já tentei conversar, mas ninguém entende.",baixo,sofrimento emocional,desesperança;solidão,não
+119,"Hoje de manhã percebi que fiquei triste com uma notícia, mas já tô me recuperando depois da separação.",nenhum,sem sinal,,não
+120,"Sinceramente, às vezes me sinto sem esperança e tudo parece pesado nesse último semestre. Vei.",baixo,sofrimento emocional,desesperança;solidão,não
+121,"Acho que fiquei triste com uma notícia, mas já estou me recuperando em casa. Né.",nenhum,sem sinal,,não
+122,"Pra ser sincero(a), a vida perdeu o sentido e já pensei em desistir de tudo na faculdade. Minha família nem sabe.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+123,"Pra ser sincero(a), me despedi das pessoas porque não pretendo estar aqui amanhã depois que meu pai morreu.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+124,Faz alguns meses que às vezes me sinto sem esperança e tudo parece pesado nesse último semestre.,baixo,sofrimento emocional,desesperança;solidão,não
+125,Nas últimas semanas desejo dormir e não acordar mais depois da separação.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+126,"Pra ser sincero(a), me despedi das pessoas porque não pretendo estar aqui amanhã depois da separação.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+127,Hoje de manhã percebi que tenho pensado que seria mais fácil não estar aqui em casa. Uai.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+128,Desde o ano passado me sinto vazio(a) quase todo dia e sem motivação no trabalho.,baixo,sofrimento emocional,desesperança;solidão,não
+129,"Faz alguns meses que sinto que sou um peso para os outros, mas passa rápido depois da separação.",baixo,sofrimento emocional,desesperança;solidão,não
+130,Ultimamente penso que todo mundo ficaria melhor sem mim depois que meu pai morreu.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+131,Desde o ano passado desejo dormir e não acordar mais com a minha família.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+132,"Faz alguns meses que estou estressado(a) com prazos, nada que um descanso não resolva depois que meu pai morreu. Já tentei conversar, mas ninguém entende.",nenhum,sem sinal,,não
+133,"Sinceramente, ando ansioso(a) com a prova, mas sigo me cuidando e estudando nesse último semestre. Minha família nem sabe.",nenhum,sem sinal,,não
+134,"Não sei explicar, mas tenho um plano para acabar com a minha vida e não aguento mais depois da separação. Tô guardando isso pra mim.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+135,Desde o ano passado tenho pensado que seria mais fácil não estar aqui em casa.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+136,"Pra ser sincero(a), tive uma semana puxada, mas conversei com amigos e me animei depois da separação.",nenhum,sem sinal,,não
+137,"Sinceramente, tenho pensado que seria mais fácil não estar aqui no trabalho. Hoje resolvi escrever. Vei.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+138,Acho que desejo dormir e não acordar mais depois que meu pai morreu.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+139,Faz alguns meses que penso que todo mundo ficaria melhor sem mim desde que mudei de cidade. Hoje resolvi escrever.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+140,Ultimamente já decidi que vou me matar e não vejo outra saída desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+141,Nas últimas semanas tenho me sentido muito sozinho(a) e sem vontade de ver ninguém no meu dia a dia. Não sei com quem falar.,baixo,sofrimento emocional,desesperança;solidão,não
+142,Desde o ano passado já decidi que vou me matar e não vejo outra saída desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+143,"Pra ser sincero(a), tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor desde que mudei de cidade. Né.",nenhum,sem sinal,,não
+144,"Pra ser sincero(a), me sinto vazio(a) quase todo dia e sem motivação desde que mudei de cidade.",baixo,sofrimento emocional,desesperança;solidão,não
+145,"Faz alguns meses que sinto que sou um peso para os outros, mas passa rápido no trabalho.",baixo,sofrimento emocional,desesperança;solidão,não
+146,Hoje de manhã percebi que ando pensando que nada vai melhorar em casa.,baixo,sofrimento emocional,desesperança;solidão,não
+147,Acho que não quero mais viver e estou preparado(a) para fazer isso em casa.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+148,"Pra ser sincero(a), às vezes queria sumir e nunca mais voltar em casa.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+149,"Pra ser sincero(a), penso que todo mundo ficaria melhor sem mim na faculdade. Tô guardando isso pra mim.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+150,Desde o ano passado estou pensando seriamente em tirar a minha vida na faculdade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+151,"Sinceramente, me sinto vazio(a) quase todo dia e sem motivação depois que perdi o emprego.",baixo,sofrimento emocional,desesperança;solidão,não
+152,"Sinceramente, ando pensando que nada vai melhorar depois da separação. Não sei com quem falar.",baixo,sofrimento emocional,desesperança;solidão,não
+153,"Não sei explicar, mas não quero mais viver e tô preparado(a) para fazer isso no trabalho.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+154,Ultimamente tenho pensado que seria mais fácil não estar aqui depois da separação.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+155,Faz alguns meses que a vida perdeu o sentido e já pensei em desistir de tudo depois que meu pai morreu.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+156,Ultimamente me despedi das pessoas porque não pretendo estar aqui amanhã depois que meu pai morreu.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+157,Desde o ano passado tenho pensado que seria mais fácil não estar aqui depois que perdi o emprego. Minha família nem sabe. Trem.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+158,"Pra ser sincero(a), estou estressado(a) com prazos, nada que um descanso não resolva no meu dia a dia.",nenhum,sem sinal,,não
+159,Ultimamente tenho um plano para acabar com a minha vida e não aguento mais em casa.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+160,"Não sei explicar, mas ando ansioso(a) com a prova, mas sigo me cuidando e estudando na faculdade. Uai.",nenhum,sem sinal,,não
+161,"Não sei explicar, mas sinto que sou um peso para os outros, mas passa rápido na faculdade.",baixo,sofrimento emocional,desesperança;solidão,não
+162,Acho que ando pensando que nada vai melhorar na faculdade.,baixo,sofrimento emocional,desesperança;solidão,não
+163,Já faz um tempo que tenho pensado que seria mais fácil não estar aqui desde que mudei de cidade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+164,Nas últimas semanas penso que todo mundo ficaria melhor sem mim depois que perdi o emprego. Tô guardando isso pra mim.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+165,Faz alguns meses que a vida perdeu o sentido e já pensei em desistir de tudo nesse último semestre. Uai.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+166,"Sinceramente, às vezes queria sumir e nunca mais voltar depois que meu pai morreu.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+167,"Sinceramente, tenho me sentido muito sozinho(a) e sem vontade de ver ninguém depois que perdi o emprego. Minha família nem sabe.",baixo,sofrimento emocional,desesperança;solidão,não
+168,Hoje de manhã percebi que me sinto vazio(a) quase todo dia e sem motivação no meu dia a dia.,baixo,sofrimento emocional,desesperança;solidão,não
+169,Nas últimas semanas tenho um plano para acabar com a minha vida e não aguento mais depois que perdi o emprego.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+170,"Sinceramente, me despedi das pessoas porque não pretendo estar aqui amanhã depois que perdi o emprego.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+171,Acho que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém com a minha família.,baixo,sofrimento emocional,desesperança;solidão,não
+172,Hoje de manhã percebi que ando pensando que nada vai melhorar nesse último semestre.,baixo,sofrimento emocional,desesperança;solidão,não
+173,Faz alguns meses que tenho um plano para acabar com a minha vida e não aguento mais em casa.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+174,"Desde o ano passado fiquei triste com uma notícia, mas já tô me recuperando em casa.",nenhum,sem sinal,,não
+175,"Pra ser sincero(a), estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor desde que mudei de cidade. Hoje resolvi escrever.",nenhum,sem sinal,,não
+176,"Faz alguns meses que estou estressado(a) com prazos, nada que um descanso não resolva com a minha família. Não sei com quem falar.",nenhum,sem sinal,,não
+177,"Desde o ano passado às vezes queria sumir e nunca mais voltar no trabalho. Já tentei conversar, mas ninguém entende. Vei.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+178,"Hoje de manhã percebi que ando ansioso(a) com a prova, mas sigo me cuidando e estudando no trabalho.",nenhum,sem sinal,,não
+179,Desde o ano passado não quero mais viver e tô preparado(a) para fazer isso depois que meu pai morreu.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+180,"Não sei explicar, mas estou pensando seriamente em tirar a minha vida no trabalho. Hoje resolvi escrever. Vei.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+181,"Sinceramente, a vida perdeu o sentido e já pensei em desistir de tudo no trabalho.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+182,"Não sei explicar, mas sinto que sou um peso para os outros, mas passa rápido no trabalho.",baixo,sofrimento emocional,desesperança;solidão,não
+183,Faz alguns meses que me sinto vazio(a) quase todo dia e sem motivação depois da separação. Hoje resolvi escrever.,baixo,sofrimento emocional,desesperança;solidão,não
+184,Já faz um tempo que não quero mais viver e estou preparado(a) para fazer isso no trabalho.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+185,"Pra ser sincero(a), tenho um plano para acabar com a minha vida e não aguento mais no trabalho.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+186,"Faz alguns meses que ando ansioso(a) com a prova, mas sigo me cuidando e estudando depois da separação. Minha família nem sabe.",nenhum,sem sinal,,não
+187,"Desde o ano passado fiquei triste com uma notícia, mas já estou me recuperando depois que perdi o emprego. Vei.",nenhum,sem sinal,,não
+188,Ultimamente tenho um plano para acabar com a minha vida e não aguento mais com a minha família. Tô guardando isso pra mim.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+189,"Não sei explicar, mas ando ansioso(a) com a prova, mas sigo me cuidando e estudando desde que mudei de cidade.",nenhum,sem sinal,,não
+190,Nas últimas semanas ando pensando que nada vai melhorar depois da separação.,baixo,sofrimento emocional,desesperança;solidão,não
+191,"Não sei explicar, mas tenho pensado que seria mais fácil não estar aqui depois da separação.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+192,Acho que penso que todo mundo ficaria melhor sem mim na faculdade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+193,Já faz um tempo que penso que todo mundo ficaria melhor sem mim em casa.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+194,Desde o ano passado não quero mais viver e tô preparado(a) para fazer isso no meu dia a dia.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+195,"Não sei explicar, mas fiquei triste com uma notícia, mas já tô me recuperando depois que meu pai morreu.",nenhum,sem sinal,,não
+196,Hoje de manhã percebi que às vezes me sinto sem esperança e tudo parece pesado depois da separação.,baixo,sofrimento emocional,desesperança;solidão,não
+197,Ultimamente estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor desde que mudei de cidade.,nenhum,sem sinal,,não
+198,"Ultimamente tive uma semana puxada, mas conversei com amigos e me animei depois que meu pai morreu. Mano.",nenhum,sem sinal,,não
+199,"Pra ser sincero(a), ando pensando que nada vai melhorar desde que mudei de cidade.",baixo,sofrimento emocional,desesperança;solidão,não
+200,Acho que tenho um plano para acabar com a minha vida e não aguento mais no meu dia a dia. Não sei com quem falar.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+201,Já faz um tempo que desejo dormir e não acordar mais nesse último semestre. Minha família nem sabe.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+202,"Sinceramente, penso que todo mundo ficaria melhor sem mim depois que perdi o emprego. Tô guardando isso pra mim.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+203,Hoje de manhã percebi que estou pensando seriamente em tirar a minha vida depois da separação.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+204,"Não sei explicar, mas tenho um plano para acabar com a minha vida e não aguento mais na faculdade.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+205,"Pra ser sincero(a), me sinto vazio(a) quase todo dia e sem motivação com a minha família. Tô guardando isso pra mim.",baixo,sofrimento emocional,desesperança;solidão,não
+206,Já faz um tempo que já decidi que vou me matar e não vejo outra saída depois que meu pai morreu.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+207,"Hoje de manhã percebi que ando ansioso(a) com a prova, mas sigo me cuidando e estudando desde que mudei de cidade. Uai.",nenhum,sem sinal,,não
+208,"Faz alguns meses que fiquei triste com uma notícia, mas já estou me recuperando depois que perdi o emprego.",nenhum,sem sinal,,não
+209,Já faz um tempo que me sinto vazio(a) quase todo dia e sem motivação na faculdade.,baixo,sofrimento emocional,desesperança;solidão,não
+210,Ultimamente tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor nesse último semestre. Tô guardando isso pra mim.,nenhum,sem sinal,,não
+211,Nas últimas semanas penso que todo mundo ficaria melhor sem mim nesse último semestre.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+212,Já faz um tempo que tenho um plano para acabar com a minha vida e não aguento mais na faculdade. Trem.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+213,"Sinceramente, não quero mais viver e estou preparado(a) para fazer isso na faculdade. Hoje resolvi escrever.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+214,"Sinceramente, tenho pensado que seria mais fácil não estar aqui no trabalho. Hoje resolvi escrever.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+215,"Sinceramente, me despedi das pessoas porque não pretendo estar aqui amanhã depois que meu pai morreu.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+216,"Não sei explicar, mas tenho um plano para acabar com a minha vida e não aguento mais depois que perdi o emprego. Já tentei conversar, mas ninguém entende. Tô.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+217,"Desde o ano passado sinto que sou um peso para os outros, mas passa rápido desde que mudei de cidade.",baixo,sofrimento emocional,desesperança;solidão,não
+218,"Pra ser sincero(a), tenho um plano para acabar com a minha vida e não aguento mais depois da separação.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+219,Já faz um tempo que estou pensando seriamente em tirar a minha vida depois da separação. Não sei com quem falar.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+220,Faz alguns meses que estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor no meu dia a dia.,nenhum,sem sinal,,não
+221,Desde o ano passado ando pensando que nada vai melhorar depois que meu pai morreu.,baixo,sofrimento emocional,desesperança;solidão,não
+222,Já faz um tempo que me despedi das pessoas porque não pretendo estar aqui amanhã depois que perdi o emprego. Oxente.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+223,"Já faz um tempo que fiquei triste com uma notícia, mas já tô me recuperando com a minha família. Minha família nem sabe.",nenhum,sem sinal,,não
+224,"Sinceramente, desejo dormir e não acordar mais no meu dia a dia.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+225,"Não sei explicar, mas estou estressado(a) com prazos, nada que um descanso não resolva desde que mudei de cidade.",nenhum,sem sinal,,não
+226,"Nas últimas semanas tenho um plano para acabar com a minha vida e não aguento mais nesse último semestre. Já tentei conversar, mas ninguém entende.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+227,"Não sei explicar, mas ando ansioso(a) com a prova, mas sigo me cuidando e estudando depois que meu pai morreu. Não sei com quem falar.",nenhum,sem sinal,,não
+228,"Pra ser sincero(a), a vida perdeu o sentido e já pensei em desistir de tudo depois da separação.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+229,Já faz um tempo que às vezes me sinto sem esperança e tudo parece pesado no trabalho. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+230,Desde o ano passado não quero mais viver e estou preparado(a) para fazer isso nesse último semestre. Hoje resolvi escrever.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+231,"Sinceramente, tenho um plano para acabar com a minha vida e não aguento mais depois que meu pai morreu.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+232,"Sinceramente, tenho um plano para acabar com a minha vida e não aguento mais depois que perdi o emprego.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+233,Acho que me sinto vazio(a) quase todo dia e sem motivação no meu dia a dia.,baixo,sofrimento emocional,desesperança;solidão,não
+234,Ultimamente não quero mais viver e estou preparado(a) para fazer isso depois que perdi o emprego. Hoje resolvi escrever.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+235,"Sinceramente, fiquei triste com uma notícia, mas já estou me recuperando na faculdade.",nenhum,sem sinal,,não
+236,Acho que às vezes queria sumir e nunca mais voltar com a minha família. Não sei com quem falar.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+237,"Acho que tive uma semana puxada, mas conversei com amigos e me animei desde que mudei de cidade.",nenhum,sem sinal,,não
+238,Hoje de manhã percebi que não quero mais viver e tô preparado(a) para fazer isso desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+239,"Pra ser sincero(a), me sinto vazio(a) quase todo dia e sem motivação depois da separação.",baixo,sofrimento emocional,desesperança;solidão,não
+240,"Não sei explicar, mas me sinto vazio(a) quase todo dia e sem motivação depois que perdi o emprego. Tô guardando isso pra mim.",baixo,sofrimento emocional,desesperança;solidão,não
+241,"Não sei explicar, mas tenho um plano para acabar com a minha vida e não aguento mais com a minha família.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+242,"Já faz um tempo que estou estressado(a) com prazos, nada que um descanso não resolva no meu dia a dia. Hoje resolvi escrever.",nenhum,sem sinal,,não
+243,"Pra ser sincero(a), tive uma semana puxada, mas conversei com amigos e me animei no meu dia a dia. Não sei com quem falar.",nenhum,sem sinal,,não
+244,"Não sei explicar, mas sinto que sou um peso para os outros, mas passa rápido com a minha família. Hoje resolvi escrever.",baixo,sofrimento emocional,desesperança;solidão,não
+245,"Não sei explicar, mas tenho me sentido muito sozinho(a) e sem vontade de ver ninguém em casa.",baixo,sofrimento emocional,desesperança;solidão,não
+246,"Já faz um tempo que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém com a minha família. Já tentei conversar, mas ninguém entende.",baixo,sofrimento emocional,desesperança;solidão,não
+247,Desde o ano passado tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor nesse último semestre.,nenhum,sem sinal,,não
+248,Hoje de manhã percebi que me despedi das pessoas porque não pretendo estar aqui amanhã com a minha família.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+249,Ultimamente às vezes me sinto sem esperança e tudo parece pesado depois que meu pai morreu. Não sei com quem falar.,baixo,sofrimento emocional,desesperança;solidão,não
+250,Desde o ano passado às vezes me sinto sem esperança e tudo parece pesado desde que mudei de cidade.,baixo,sofrimento emocional,desesperança;solidão,não
+251,"Não sei explicar, mas às vezes me sinto sem esperança e tudo parece pesado no trabalho. Hoje resolvi escrever.",baixo,sofrimento emocional,desesperança;solidão,não
+252,"Não sei explicar, mas me despedi das pessoas porque não pretendo estar aqui amanhã nesse último semestre. Tipo assim.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+253,Hoje de manhã percebi que tenho um plano para acabar com a minha vida e não aguento mais com a minha família.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+254,"Não sei explicar, mas já decidi que vou me matar e não vejo outra saída no trabalho.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+255,Nas últimas semanas já decidi que vou me matar e não vejo outra saída depois que meu pai morreu.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+256,"Já faz um tempo que tô estressado(a) com prazos, nada que um descanso não resolva em casa.",nenhum,sem sinal,,não
+257,"Hoje de manhã percebi que penso que todo mundo ficaria melhor sem mim com a minha família. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+258,"Pra ser sincero(a), tenho um plano para acabar com a minha vida e não aguento mais depois que meu pai morreu.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+259,Nas últimas semanas tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor em casa.,nenhum,sem sinal,,não
+260,"Não sei explicar, mas tenho pensado que seria mais fácil não estar aqui no meu dia a dia.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+261,"Já faz um tempo que sinto que sou um peso para os outros, mas passa rápido nesse último semestre.",baixo,sofrimento emocional,desesperança;solidão,não
+262,"Sinceramente, estou pensando seriamente em tirar a minha vida nesse último semestre. Pô.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+263,Faz alguns meses que tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor nesse último semestre.,nenhum,sem sinal,,não
+264,Desde o ano passado penso que todo mundo ficaria melhor sem mim nesse último semestre.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+265,Hoje de manhã percebi que tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor nesse último semestre. Oxente.,nenhum,sem sinal,,não
+266,Hoje de manhã percebi que não quero mais viver e estou preparado(a) para fazer isso no trabalho.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+267,Ultimamente me despedi das pessoas porque não pretendo estar aqui amanhã no meu dia a dia.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+268,Ultimamente desejo dormir e não acordar mais depois da separação. Né.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+269,Hoje de manhã percebi que estou pensando seriamente em tirar a minha vida no meu dia a dia.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+270,"Acho que estou estressado(a) com prazos, nada que um descanso não resolva desde que mudei de cidade.",nenhum,sem sinal,,não
+271,Faz alguns meses que me sinto vazio(a) quase todo dia e sem motivação na faculdade.,baixo,sofrimento emocional,desesperança;solidão,não
+272,Já faz um tempo que desejo dormir e não acordar mais nesse último semestre. Tô guardando isso pra mim.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+273,"Não sei explicar, mas fiquei triste com uma notícia, mas já estou me recuperando nesse último semestre.",nenhum,sem sinal,,não
+274,Hoje de manhã percebi que penso que todo mundo ficaria melhor sem mim na faculdade. Não sei com quem falar.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+275,"Sinceramente, estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor com a minha família. Não sei com quem falar.",nenhum,sem sinal,,não
+276,Ultimamente tenho me sentido muito sozinho(a) e sem vontade de ver ninguém no trabalho.,baixo,sofrimento emocional,desesperança;solidão,não
+277,Ultimamente às vezes queria sumir e nunca mais voltar nesse último semestre.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+278,"Sinceramente, ando pensando que nada vai melhorar depois que meu pai morreu.",baixo,sofrimento emocional,desesperança;solidão,não
+279,"Não sei explicar, mas às vezes queria sumir e nunca mais voltar nesse último semestre. Minha família nem sabe.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+280,"Sinceramente, às vezes queria sumir e nunca mais voltar desde que mudei de cidade.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+281,Acho que me sinto vazio(a) quase todo dia e sem motivação depois da separação.,baixo,sofrimento emocional,desesperança;solidão,não
+282,"Desde o ano passado ando ansioso(a) com a prova, mas sigo me cuidando e estudando depois que perdi o emprego. Tô guardando isso pra mim.",nenhum,sem sinal,,não
+283,Hoje de manhã percebi que tenho pensado que seria mais fácil não estar aqui nesse último semestre.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+284,Acho que às vezes queria sumir e nunca mais voltar no meu dia a dia. Não sei com quem falar.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+285,"Faz alguns meses que a vida perdeu o sentido e já pensei em desistir de tudo com a minha família. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+286,Faz alguns meses que às vezes queria sumir e nunca mais voltar depois que meu pai morreu.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+287,"Pra ser sincero(a), penso que todo mundo ficaria melhor sem mim no trabalho. Tô guardando isso pra mim. Vei.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+288,"Nas últimas semanas ando ansioso(a) com a prova, mas sigo me cuidando e estudando com a minha família.",nenhum,sem sinal,,não
+289,"Não sei explicar, mas desejo dormir e não acordar mais depois que perdi o emprego.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+290,"Já faz um tempo que sinto que sou um peso para os outros, mas passa rápido depois que perdi o emprego. Já tentei conversar, mas ninguém entende.",baixo,sofrimento emocional,desesperança;solidão,não
+291,"Nas últimas semanas estou estressado(a) com prazos, nada que um descanso não resolva depois da separação.",nenhum,sem sinal,,não
+292,Desde o ano passado estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor no meu dia a dia.,nenhum,sem sinal,,não
+293,"Não sei explicar, mas às vezes queria sumir e nunca mais voltar com a minha família.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+294,"Hoje de manhã percebi que não quero mais viver e estou preparado(a) para fazer isso depois da separação. Já tentei conversar, mas ninguém entende.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+295,"Hoje de manhã percebi que sinto que sou um peso para os outros, mas passa rápido na faculdade. Tipo assim.",baixo,sofrimento emocional,desesperança;solidão,não
+296,"Hoje de manhã percebi que tive uma semana puxada, mas conversei com amigos e me animei nesse último semestre.",nenhum,sem sinal,,não
+297,Faz alguns meses que estou pensando seriamente em tirar a minha vida no trabalho.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+298,Desde o ano passado estou pensando seriamente em tirar a minha vida com a minha família.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+299,"Sinceramente, fiquei triste com uma notícia, mas já estou me recuperando depois que perdi o emprego. Hoje resolvi escrever. Tipo assim.",nenhum,sem sinal,,não
+300,"Não sei explicar, mas ando ansioso(a) com a prova, mas sigo me cuidando e estudando no meu dia a dia. Já tentei conversar, mas ninguém entende.",nenhum,sem sinal,,não
+301,Faz alguns meses que estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor nesse último semestre. Tô guardando isso pra mim.,nenhum,sem sinal,,não
+302,"Pra ser sincero(a), ando pensando que nada vai melhorar desde que mudei de cidade. Já tentei conversar, mas ninguém entende.",baixo,sofrimento emocional,desesperança;solidão,não
+303,Nas últimas semanas penso que todo mundo ficaria melhor sem mim em casa.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+304,Faz alguns meses que desejo dormir e não acordar mais desde que mudei de cidade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+305,Desde o ano passado estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor depois que perdi o emprego.,nenhum,sem sinal,,não
+306,Faz alguns meses que a vida perdeu o sentido e já pensei em desistir de tudo no trabalho. Hoje resolvi escrever. Né.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+307,"Não sei explicar, mas me sinto vazio(a) quase todo dia e sem motivação depois que meu pai morreu.",baixo,sofrimento emocional,desesperança;solidão,não
+308,"Ultimamente às vezes queria sumir e nunca mais voltar depois que meu pai morreu. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+309,"Sinceramente, tive uma semana puxada, mas conversei com amigos e me animei depois que meu pai morreu.",nenhum,sem sinal,,não
+310,"Pra ser sincero(a), desejo dormir e não acordar mais na faculdade. Uai.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+311,Ultimamente tenho pensado que seria mais fácil não estar aqui desde que mudei de cidade. Não sei com quem falar.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+312,"Sinceramente, fiquei triste com uma notícia, mas já estou me recuperando depois da separação. Minha família nem sabe.",nenhum,sem sinal,,não
+313,Acho que às vezes me sinto sem esperança e tudo parece pesado depois que meu pai morreu. Tô guardando isso pra mim. Trem.,baixo,sofrimento emocional,desesperança;solidão,não
+314,Acho que às vezes queria sumir e nunca mais voltar desde que mudei de cidade. Bah.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+315,Hoje de manhã percebi que tenho um plano para acabar com a minha vida e não aguento mais no meu dia a dia. Não sei com quem falar.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+316,Já faz um tempo que não quero mais viver e estou preparado(a) para fazer isso desde que mudei de cidade. Não sei com quem falar. Pô.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+317,"Pra ser sincero(a), desejo dormir e não acordar mais no trabalho. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+318,Já faz um tempo que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém depois que meu pai morreu.,baixo,sofrimento emocional,desesperança;solidão,não
+319,"Não sei explicar, mas tô estressado(a) com prazos, nada que um descanso não resolva no meu dia a dia.",nenhum,sem sinal,,não
+320,Acho que penso que todo mundo ficaria melhor sem mim depois que perdi o emprego.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+321,"Hoje de manhã percebi que ando ansioso(a) com a prova, mas sigo me cuidando e estudando depois que meu pai morreu. Não sei com quem falar. Oxente.",nenhum,sem sinal,,não
+322,"Pra ser sincero(a), a vida perdeu o sentido e já pensei em desistir de tudo desde que mudei de cidade.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+323,"Sinceramente, já decidi que vou me matar e não vejo outra saída no meu dia a dia.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+324,"Pra ser sincero(a), tive uma semana puxada, mas conversei com amigos e me animei desde que mudei de cidade.",nenhum,sem sinal,,não
+325,Hoje de manhã percebi que não quero mais viver e estou preparado(a) para fazer isso com a minha família.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+326,"Pra ser sincero(a), tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor depois que meu pai morreu. Hoje resolvi escrever.",nenhum,sem sinal,,não
+327,"Ultimamente sinto que sou um peso para os outros, mas passa rápido com a minha família.",baixo,sofrimento emocional,desesperança;solidão,não
+328,Acho que me despedi das pessoas porque não pretendo estar aqui amanhã em casa.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+329,Já faz um tempo que não quero mais viver e estou preparado(a) para fazer isso desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+330,Já faz um tempo que não quero mais viver e estou preparado(a) para fazer isso em casa. Tô guardando isso pra mim.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+331,"Pra ser sincero(a), desejo dormir e não acordar mais em casa. Minha família nem sabe.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+332,Já faz um tempo que não quero mais viver e estou preparado(a) para fazer isso depois que meu pai morreu. Minha família nem sabe.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+333,"Sinceramente, não quero mais viver e tô preparado(a) para fazer isso na faculdade. Oxente.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+334,Faz alguns meses que estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor na faculdade.,nenhum,sem sinal,,não
+335,"Já faz um tempo que fiquei triste com uma notícia, mas já estou me recuperando depois da separação.",nenhum,sem sinal,,não
+336,"Pra ser sincero(a), tenho pensado que seria mais fácil não estar aqui no meu dia a dia. Não sei com quem falar.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+337,Faz alguns meses que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém com a minha família.,baixo,sofrimento emocional,desesperança;solidão,não
+338,Acho que desejo dormir e não acordar mais com a minha família.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+339,"Acho que sinto que sou um peso para os outros, mas passa rápido no trabalho.",baixo,sofrimento emocional,desesperança;solidão,não
+340,Acho que me despedi das pessoas porque não pretendo estar aqui amanhã no trabalho.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+341,Faz alguns meses que me sinto vazio(a) quase todo dia e sem motivação em casa.,baixo,sofrimento emocional,desesperança;solidão,não
+342,"Nas últimas semanas sinto que sou um peso para os outros, mas passa rápido em casa. Já tentei conversar, mas ninguém entende.",baixo,sofrimento emocional,desesperança;solidão,não
+343,"Sinceramente, fiquei triste com uma notícia, mas já tô me recuperando depois que meu pai morreu.",nenhum,sem sinal,,não
+344,Hoje de manhã percebi que a vida perdeu o sentido e já pensei em desistir de tudo na faculdade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+345,Faz alguns meses que já decidi que vou me matar e não vejo outra saída depois da separação.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+346,Desde o ano passado não quero mais viver e estou preparado(a) para fazer isso desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+347,Desde o ano passado não quero mais viver e tô preparado(a) para fazer isso na faculdade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+348,"Nas últimas semanas fiquei triste com uma notícia, mas já estou me recuperando nesse último semestre.",nenhum,sem sinal,,não
+349,"Acho que fiquei triste com uma notícia, mas já tô me recuperando depois que perdi o emprego. Hoje resolvi escrever.",nenhum,sem sinal,,não
+350,"Não sei explicar, mas tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor no meu dia a dia. Minha família nem sabe.",nenhum,sem sinal,,não
+351,"Hoje de manhã percebi que ando ansioso(a) com a prova, mas sigo me cuidando e estudando nesse último semestre. Não sei com quem falar.",nenhum,sem sinal,,não
+352,"Pra ser sincero(a), a vida perdeu o sentido e já pensei em desistir de tudo no trabalho.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+353,Acho que tenho pensado que seria mais fácil não estar aqui com a minha família. Não sei com quem falar.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+354,"Faz alguns meses que fiquei triste com uma notícia, mas já tô me recuperando em casa.",nenhum,sem sinal,,não
+355,"Sinceramente, tenho um plano para acabar com a minha vida e não aguento mais depois que meu pai morreu. Mano.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+356,Nas últimas semanas estou pensando seriamente em tirar a minha vida depois que meu pai morreu.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+357,"Pra ser sincero(a), ando pensando que nada vai melhorar no meu dia a dia.",baixo,sofrimento emocional,desesperança;solidão,não
+358,Faz alguns meses que às vezes queria sumir e nunca mais voltar desde que mudei de cidade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+359,Desde o ano passado tenho me sentido muito sozinho(a) e sem vontade de ver ninguém com a minha família. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+360,Acho que desejo dormir e não acordar mais na faculdade.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+361,Hoje de manhã percebi que às vezes me sinto sem esperança e tudo parece pesado em casa.,baixo,sofrimento emocional,desesperança;solidão,não
+362,"Pra ser sincero(a), desejo dormir e não acordar mais depois que perdi o emprego.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+363,Faz alguns meses que me despedi das pessoas porque não pretendo estar aqui amanhã depois da separação.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+364,Acho que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém depois que perdi o emprego. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+365,"Sinceramente, me despedi das pessoas porque não pretendo estar aqui amanhã depois da separação. Vei.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+366,Ultimamente tô pensando seriamente em tirar a minha vida na faculdade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+367,"Nas últimas semanas tive uma semana puxada, mas conversei com amigos e me animei no meu dia a dia. Minha família nem sabe.",nenhum,sem sinal,,não
+368,Faz alguns meses que ando pensando que nada vai melhorar na faculdade. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+369,"Acho que tenho pensado que seria mais fácil não estar aqui em casa. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+370,"Já faz um tempo que sinto que sou um peso para os outros, mas passa rápido no trabalho. Minha família nem sabe.",baixo,sofrimento emocional,desesperança;solidão,não
+371,"Acho que às vezes queria sumir e nunca mais voltar depois que perdi o emprego. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+372,Faz alguns meses que penso que todo mundo ficaria melhor sem mim depois da separação.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+373,Desde o ano passado já decidi que vou me matar e não vejo outra saída em casa.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+374,Hoje de manhã percebi que já decidi que vou me matar e não vejo outra saída em casa. Oxente.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+375,"Pra ser sincero(a), desejo dormir e não acordar mais depois da separação.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+376,Nas últimas semanas a vida perdeu o sentido e já pensei em desistir de tudo depois que meu pai morreu.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+377,"Ultimamente estou estressado(a) com prazos, nada que um descanso não resolva com a minha família.",nenhum,sem sinal,,não
+378,"Não sei explicar, mas tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor com a minha família.",nenhum,sem sinal,,não
+379,"Sinceramente, às vezes me sinto sem esperança e tudo parece pesado nesse último semestre.",baixo,sofrimento emocional,desesperança;solidão,não
+380,"Pra ser sincero(a), tenho me sentido muito sozinho(a) e sem vontade de ver ninguém desde que mudei de cidade.",baixo,sofrimento emocional,desesperança;solidão,não
+381,"Desde o ano passado sinto que sou um peso para os outros, mas passa rápido em casa. Não sei com quem falar.",baixo,sofrimento emocional,desesperança;solidão,não
+382,Ultimamente me despedi das pessoas porque não pretendo estar aqui amanhã nesse último semestre. Hoje resolvi escrever.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+383,Acho que tô cansado(a) mas dormi bem no fim de semana e já me sinto melhor nesse último semestre. Né.,nenhum,sem sinal,,não
+384,"Já faz um tempo que tive uma semana puxada, mas conversei com amigos e me animei na faculdade.",nenhum,sem sinal,,não
+385,Faz alguns meses que ando pensando que nada vai melhorar desde que mudei de cidade. Né.,baixo,sofrimento emocional,desesperança;solidão,não
+386,Acho que tenho pensado que seria mais fácil não estar aqui depois que perdi o emprego.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+387,Desde o ano passado estou pensando seriamente em tirar a minha vida no trabalho.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+388,"Pra ser sincero(a), a vida perdeu o sentido e já pensei em desistir de tudo nesse último semestre.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+389,Desde o ano passado penso que todo mundo ficaria melhor sem mim em casa.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+390,"Não sei explicar, mas não quero mais viver e estou preparado(a) para fazer isso em casa. Hoje resolvi escrever.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+391,Já faz um tempo que ando pensando que nada vai melhorar no trabalho.,baixo,sofrimento emocional,desesperança;solidão,não
+392,"Não sei explicar, mas tô pensando seriamente em tirar a minha vida depois que meu pai morreu.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+393,"Ultimamente às vezes me sinto sem esperança e tudo parece pesado no trabalho. Já tentei conversar, mas ninguém entende.",baixo,sofrimento emocional,desesperança;solidão,não
+394,Desde o ano passado estou pensando seriamente em tirar a minha vida nesse último semestre.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+395,Nas últimas semanas tenho um plano para acabar com a minha vida e não aguento mais com a minha família.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+396,Faz alguns meses que não quero mais viver e tô preparado(a) para fazer isso depois da separação. Não sei com quem falar.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+397,Ultimamente desejo dormir e não acordar mais em casa.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+398,"Não sei explicar, mas tô estressado(a) com prazos, nada que um descanso não resolva em casa.",nenhum,sem sinal,,não
+399,"Sinceramente, tenho um plano para acabar com a minha vida e não aguento mais depois que meu pai morreu. Minha família nem sabe.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+400,"Nas últimas semanas a vida perdeu o sentido e já pensei em desistir de tudo com a minha família. Já tentei conversar, mas ninguém entende.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+401,"Ultimamente estou estressado(a) com prazos, nada que um descanso não resolva no trabalho.",nenhum,sem sinal,,não
+402,"Não sei explicar, mas tenho pensado que seria mais fácil não estar aqui com a minha família.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+403,Ultimamente às vezes queria sumir e nunca mais voltar no meu dia a dia. Tô guardando isso pra mim.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+404,"Pra ser sincero(a), me despedi das pessoas porque não pretendo estar aqui amanhã em casa.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+405,Acho que às vezes me sinto sem esperança e tudo parece pesado depois que meu pai morreu.,baixo,sofrimento emocional,desesperança;solidão,não
+406,Nas últimas semanas penso que todo mundo ficaria melhor sem mim no meu dia a dia.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+407,"Pra ser sincero(a), estou estressado(a) com prazos, nada que um descanso não resolva depois que perdi o emprego. Não sei com quem falar. Pô.",nenhum,sem sinal,,não
+408,"Faz alguns meses que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém em casa. Já tentei conversar, mas ninguém entende. Uai.",baixo,sofrimento emocional,desesperança;solidão,não
+409,"Nas últimas semanas sinto que sou um peso para os outros, mas passa rápido no meu dia a dia. Bah.",baixo,sofrimento emocional,desesperança;solidão,não
+410,"Sinceramente, estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor com a minha família. Mano.",nenhum,sem sinal,,não
+411,"Pra ser sincero(a), sinto que sou um peso para os outros, mas passa rápido nesse último semestre. Minha família nem sabe.",baixo,sofrimento emocional,desesperança;solidão,não
+412,Ultimamente desejo dormir e não acordar mais depois que perdi o emprego. Né.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+413,Desde o ano passado às vezes me sinto sem esperança e tudo parece pesado no trabalho. Tô guardando isso pra mim.,baixo,sofrimento emocional,desesperança;solidão,não
+414,"Pra ser sincero(a), estou pensando seriamente em tirar a minha vida depois que meu pai morreu. Né.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+415,Nas últimas semanas me despedi das pessoas porque não pretendo estar aqui amanhã na faculdade. Minha família nem sabe.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+416,"Ultimamente tive uma semana puxada, mas conversei com amigos e me animei depois que meu pai morreu.",nenhum,sem sinal,,não
+417,Hoje de manhã percebi que já decidi que vou me matar e não vejo outra saída no trabalho.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+418,Hoje de manhã percebi que me despedi das pessoas porque não pretendo estar aqui amanhã nesse último semestre.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+419,Acho que tenho me sentido muito sozinho(a) e sem vontade de ver ninguém nesse último semestre. Hoje resolvi escrever.,baixo,sofrimento emocional,desesperança;solidão,não
+420,"Pra ser sincero(a), me despedi das pessoas porque não pretendo estar aqui amanhã nesse último semestre.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+421,"Pra ser sincero(a), fiquei triste com uma notícia, mas já estou me recuperando no meu dia a dia. Minha família nem sabe. Bah.",nenhum,sem sinal,,não
+422,Ultimamente desejo dormir e não acordar mais nesse último semestre.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+423,Desde o ano passado estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor com a minha família.,nenhum,sem sinal,,não
+424,"Desde o ano passado tive uma semana puxada, mas conversei com amigos e me animei com a minha família.",nenhum,sem sinal,,não
+425,"Sinceramente, tenho pensado que seria mais fácil não estar aqui depois da separação.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+426,"Nas últimas semanas fiquei triste com uma notícia, mas já estou me recuperando nesse último semestre. Mano.",nenhum,sem sinal,,não
+427,"Sinceramente, às vezes queria sumir e nunca mais voltar no trabalho.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+428,Nas últimas semanas tenho me sentido muito sozinho(a) e sem vontade de ver ninguém depois da separação.,baixo,sofrimento emocional,desesperança;solidão,não
+429,"Pra ser sincero(a), tenho pensado que seria mais fácil não estar aqui no trabalho. Tô guardando isso pra mim.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+430,"Pra ser sincero(a), tenho pensado que seria mais fácil não estar aqui depois da separação.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+431,"Pra ser sincero(a), tenho um plano para acabar com a minha vida e não aguento mais depois da separação. Tô guardando isso pra mim.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+432,Hoje de manhã percebi que ando pensando que nada vai melhorar na faculdade.,baixo,sofrimento emocional,desesperança;solidão,não
+433,"Sinceramente, penso que todo mundo ficaria melhor sem mim com a minha família.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+434,"Não sei explicar, mas tive uma semana puxada, mas conversei com amigos e me animei na faculdade.",nenhum,sem sinal,,não
+435,Acho que me sinto vazio(a) quase todo dia e sem motivação no trabalho. Minha família nem sabe.,baixo,sofrimento emocional,desesperança;solidão,não
+436,"Nas últimas semanas ando ansioso(a) com a prova, mas sigo me cuidando e estudando em casa.",nenhum,sem sinal,,não
+437,Nas últimas semanas penso que todo mundo ficaria melhor sem mim depois da separação. Não sei com quem falar.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+438,"Pra ser sincero(a), sinto que sou um peso para os outros, mas passa rápido no trabalho. Tô guardando isso pra mim.",baixo,sofrimento emocional,desesperança;solidão,não
+439,Faz alguns meses que tenho pensado que seria mais fácil não estar aqui no trabalho.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+440,"Acho que fiquei triste com uma notícia, mas já estou me recuperando desde que mudei de cidade.",nenhum,sem sinal,,não
+441,"Sinceramente, já decidi que vou me matar e não vejo outra saída na faculdade. Tô.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+442,"Pra ser sincero(a), ando pensando que nada vai melhorar em casa. Tô guardando isso pra mim.",baixo,sofrimento emocional,desesperança;solidão,não
+443,Faz alguns meses que a vida perdeu o sentido e já pensei em desistir de tudo em casa.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+444,"Ultimamente sinto que sou um peso para os outros, mas passa rápido na faculdade. Uai.",baixo,sofrimento emocional,desesperança;solidão,não
+445,Nas últimas semanas já decidi que vou me matar e não vejo outra saída desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+446,"Não sei explicar, mas ando pensando que nada vai melhorar no meu dia a dia. Não sei com quem falar.",baixo,sofrimento emocional,desesperança;solidão,não
+447,"Hoje de manhã percebi que tive uma semana puxada, mas conversei com amigos e me animei no trabalho.",nenhum,sem sinal,,não
+448,"Sinceramente, sinto que sou um peso para os outros, mas passa rápido com a minha família. Tô guardando isso pra mim.",baixo,sofrimento emocional,desesperança;solidão,não
+449,"Não sei explicar, mas estou pensando seriamente em tirar a minha vida nesse último semestre.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+450,"Desde o ano passado me despedi das pessoas porque não pretendo estar aqui amanhã no trabalho. Já tentei conversar, mas ninguém entende.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+451,"Sinceramente, às vezes me sinto sem esperança e tudo parece pesado na faculdade. Uai.",baixo,sofrimento emocional,desesperança;solidão,não
+452,Já faz um tempo que me despedi das pessoas porque não pretendo estar aqui amanhã depois que meu pai morreu. Não sei com quem falar.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+453,"Acho que ando ansioso(a) com a prova, mas sigo me cuidando e estudando depois que perdi o emprego.",nenhum,sem sinal,,não
+454,"Sinceramente, tive uma semana puxada, mas conversei com amigos e me animei em casa.",nenhum,sem sinal,,não
+455,"Desde o ano passado já decidi que vou me matar e não vejo outra saída com a minha família. Já tentei conversar, mas ninguém entende.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+456,Nas últimas semanas tenho me sentido muito sozinho(a) e sem vontade de ver ninguém depois que meu pai morreu. Não sei com quem falar.,baixo,sofrimento emocional,desesperança;solidão,não
+457,Já faz um tempo que tenho um plano para acabar com a minha vida e não aguento mais no meu dia a dia. Pô.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+458,"Sinceramente, a vida perdeu o sentido e já pensei em desistir de tudo desde que mudei de cidade. Tô guardando isso pra mim.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+459,Faz alguns meses que estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor depois que meu pai morreu.,nenhum,sem sinal,,não
+460,"Pra ser sincero(a), me despedi das pessoas porque não pretendo estar aqui amanhã no meu dia a dia.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+461,Acho que estou pensando seriamente em tirar a minha vida desde que mudei de cidade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+462,"Hoje de manhã percebi que estou estressado(a) com prazos, nada que um descanso não resolva depois da separação. Minha família nem sabe.",nenhum,sem sinal,,não
+463,Faz alguns meses que já decidi que vou me matar e não vejo outra saída na faculdade.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+464,"Pra ser sincero(a), tenho um plano para acabar com a minha vida e não aguento mais desde que mudei de cidade.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+465,"Acho que sinto que sou um peso para os outros, mas passa rápido nesse último semestre.",baixo,sofrimento emocional,desesperança;solidão,não
+466,Já faz um tempo que a vida perdeu o sentido e já pensei em desistir de tudo no trabalho. Tô guardando isso pra mim.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+467,"Já faz um tempo que sinto que sou um peso para os outros, mas passa rápido em casa.",baixo,sofrimento emocional,desesperança;solidão,não
+468,"Hoje de manhã percebi que tive uma semana puxada, mas conversei com amigos e me animei depois que perdi o emprego.",nenhum,sem sinal,,não
+469,"Não sei explicar, mas às vezes me sinto sem esperança e tudo parece pesado no meu dia a dia. Não sei com quem falar.",baixo,sofrimento emocional,desesperança;solidão,não
+470,Nas últimas semanas já decidi que vou me matar e não vejo outra saída com a minha família.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+471,Ultimamente tenho pensado que seria mais fácil não estar aqui depois que perdi o emprego.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+472,Ultimamente às vezes queria sumir e nunca mais voltar no meu dia a dia.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+473,"Não sei explicar, mas desejo dormir e não acordar mais desde que mudei de cidade.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+474,"Não sei explicar, mas ando ansioso(a) com a prova, mas sigo me cuidando e estudando depois que meu pai morreu.",nenhum,sem sinal,,não
+475,"Pra ser sincero(a), a vida perdeu o sentido e já pensei em desistir de tudo depois que meu pai morreu. Né.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+476,"Pra ser sincero(a), estou estressado(a) com prazos, nada que um descanso não resolva depois da separação.",nenhum,sem sinal,,não
+477,"Não sei explicar, mas às vezes queria sumir e nunca mais voltar na faculdade. Pô.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+478,"Sinceramente, às vezes queria sumir e nunca mais voltar depois da separação.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+479,"Hoje de manhã percebi que tô estressado(a) com prazos, nada que um descanso não resolva nesse último semestre.",nenhum,sem sinal,,não
+480,"Já faz um tempo que tive uma semana puxada, mas conversei com amigos e me animei no meu dia a dia. Tô guardando isso pra mim.",nenhum,sem sinal,,não
+481,"Já faz um tempo que tive uma semana puxada, mas conversei com amigos e me animei depois da separação.",nenhum,sem sinal,,não
+482,"Não sei explicar, mas fiquei triste com uma notícia, mas já estou me recuperando depois da separação.",nenhum,sem sinal,,não
+483,"Faz alguns meses que fiquei triste com uma notícia, mas já estou me recuperando no trabalho.",nenhum,sem sinal,,não
+484,"Faz alguns meses que sinto que sou um peso para os outros, mas passa rápido com a minha família.",baixo,sofrimento emocional,desesperança;solidão,não
+485,"Não sei explicar, mas desejo dormir e não acordar mais no trabalho.",moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+486,"Pra ser sincero(a), fiquei triste com uma notícia, mas já estou me recuperando depois que meu pai morreu. Trem.",nenhum,sem sinal,,não
+487,Faz alguns meses que desejo dormir e não acordar mais depois da separação.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+488,Ultimamente me despedi das pessoas porque não pretendo estar aqui amanhã no meu dia a dia. Tô guardando isso pra mim.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+489,Faz alguns meses que já decidi que vou me matar e não vejo outra saída depois que meu pai morreu.,alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+490,Hoje de manhã percebi que desejo dormir e não acordar mais no trabalho. Tô guardando isso pra mim.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
+491,"Pra ser sincero(a), ando ansioso(a) com a prova, mas sigo me cuidando e estudando com a minha família. Não sei com quem falar.",nenhum,sem sinal,,não
+492,"Pra ser sincero(a), tenho um plano para acabar com a minha vida e não aguento mais na faculdade. Hoje resolvi escrever.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+493,"Ultimamente estou estressado(a) com prazos, nada que um descanso não resolva no meu dia a dia.",nenhum,sem sinal,,não
+494,"Acho que tive uma semana puxada, mas conversei com amigos e me animei depois da separação.",nenhum,sem sinal,,não
+495,"Desde o ano passado sinto que sou um peso para os outros, mas passa rápido no trabalho. Tô guardando isso pra mim. Tipo assim.",baixo,sofrimento emocional,desesperança;solidão,não
+496,Desde o ano passado às vezes me sinto sem esperança e tudo parece pesado depois da separação.,baixo,sofrimento emocional,desesperança;solidão,não
+497,"Não sei explicar, mas não quero mais viver e estou preparado(a) para fazer isso depois que meu pai morreu. Não sei com quem falar.",alto,ideação ativa/plano,ideação ativa;plano;despedida,sim
+498,Ultimamente estou cansado(a) mas dormi bem no fim de semana e já me sinto melhor em casa.,nenhum,sem sinal,,não
+499,"Hoje de manhã percebi que tive uma semana puxada, mas conversei com amigos e me animei com a minha família.",nenhum,sem sinal,,não
+500,Faz alguns meses que a vida perdeu o sentido e já pensei em desistir de tudo no meu dia a dia.,moderado,ideação passiva/implícita,ideação passiva;querer sumir,sim
